@@ -1,0 +1,1382 @@
+﻿case,target,rater,sheet,A,B,C,best,preferred,cue,PD-MC_sixths,Surface-PMC_sixths,Shape-Aware_sixths
+1,free_images/zhao-yangyang-yDejQyuR63Q-unsplash_sofa,Project team (self-reported),1,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+2,VG/2322320_toilet,Project team (self-reported),1,PD-MC,Surface-PMC,Shape-Aware,ABC,PD-MC + Surface-PMC + Shape-Aware,Visually close,2,2,2
+3,COCOA/COCO_val2014_000000296056_television,Project team (self-reported),1,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+4,VG/2352108_baseballbat,Project team (self-reported),1,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+5,VG/1592768_bed,Project team (self-reported),1,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+6,free_images/pexels-olga-helmel-1619670895-27548513_bag,Project team (self-reported),1,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Identity or context,6,0,0
+7,COCOA/COCO_train2014_000000021268_whiteplate,Project team (self-reported),1,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+8,COCOA/COCO_train2014_000000235259_Christmastray,Project team (self-reported),1,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Identity or context,0,6,0
+9,COCOA/COCO_train2014_000000028588_clock,Project team (self-reported),1,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+10,VG/2321492_greenbus,Project team (self-reported),1,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+11,COCOA/COCO_train2014_000000024671_toy,Project team (self-reported),1,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+12,VG/2320362_snowboard,Project team (self-reported),1,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Surface continuity,0,0,6
+13,laion/000011607_shirt,Project team (self-reported),1,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+14,VG/2315873_cat,Project team (self-reported),1,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+15,VG/1592523_sofa,Project team (self-reported),1,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Identity or context,6,0,0
+16,free_images/woman-8261342_640_conchshell,Project team (self-reported),1,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+17,VG/2321481_motorbike,Project team (self-reported),1,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+18,COCOA/COCO_train2014_000000137514_cat,Project team (self-reported),1,Shape-Aware,PD-MC,Surface-PMC,AC,Shape-Aware + Surface-PMC,Visually close,0,3,3
+19,free_images/pexels-julias-torten-und-tortchen-434418-19021563_icecreamcone,Project team (self-reported),1,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+20,COCOA/COCO_val2014_000000527695_whiteplate,Project team (self-reported),1,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Surface continuity,0,6,0
+21,VG/2316593_bed,Project team (self-reported),1,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+22,VG/2353868_horse,Project team (self-reported),1,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+23,COCOA/COCO_train2014_000000231351_purpledoll,Project team (self-reported),1,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+24,VG/2316808_pizza,Project team (self-reported),1,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+25,laion/000005976_laptop,Project team (self-reported),2,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+26,COCOA/COCO_train2014_000000272100_whiteplate,Project team (self-reported),2,PD-MC,Surface-PMC,Shape-Aware,BC,Surface-PMC + Shape-Aware,Visually close,0,3,3
+27,VG/2322049_fryingpan,Project team (self-reported),2,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+28,COCOA/COCO_train2014_000000150746_television,Project team (self-reported),2,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+29,COCOA/COCO_val2014_000000580255_blackdog,Project team (self-reported),2,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Fewer artifacts or duplicates,6,0,0
+30,VG/150407_whiteplate,Project team (self-reported),2,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+31,VG/2316350_surfingboard,Project team (self-reported),2,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Surface continuity,0,6,0
+32,COCOA/COCO_train2014_000000526166_bench,Project team (self-reported),2,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+33,VG/2353068_bathtub,Project team (self-reported),2,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+34,VG/2350216_bench,Project team (self-reported),2,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+35,COCOA/COCO_test2014_000000290528_fryingpan,Project team (self-reported),2,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Identity or context,0,0,6
+36,free_images/nature-7997402_640_squirrel,Project team (self-reported),2,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Surface continuity,0,6,0
+37,VG/2322562_motorbike,Project team (self-reported),2,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+38,VG/2318474_scissors,Project team (self-reported),2,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+39,VG/1593224_motorbike,Project team (self-reported),2,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+40,VG/2353302_giraffe,Project team (self-reported),2,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+41,VG/2319308_whitedesk,Project team (self-reported),2,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+42,VG/1159705_fan,Project team (self-reported),2,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+43,VG/285683_knife,Project team (self-reported),2,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Identity or context,0,0,6
+44,COCOA/COCO_train2014_000000193254_cat,Project team (self-reported),2,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+45,COCOA/COCO_train2014_000000112124_blackhorse,Project team (self-reported),2,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+46,COCOA/COCO_train2014_000000062132_browntoy,Project team (self-reported),2,PD-MC,Surface-PMC,Shape-Aware,ABC,PD-MC + Surface-PMC + Shape-Aware,Comparably poor,2,2,2
+47,VG/2353756_car,Project team (self-reported),2,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+48,VG/1159360_whitetruck,Project team (self-reported),2,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+49,VG/285890_bus,Project team (self-reported),3,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+50,VG/2321658_redbus,Project team (self-reported),3,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+51,free_images/pexels-njeromin-20177407_phone,Project team (self-reported),3,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+52,VG/1159954_bus,Project team (self-reported),3,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+53,VG/2316977_banana,Project team (self-reported),3,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+54,laion/000001896_motorcycle,Project team (self-reported),3,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+55,laion/000008112_greendoor,Project team (self-reported),3,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+56,COCOA/COCO_val2014_000000168781_horse,Project team (self-reported),3,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+57,VG/1591890_redsuitcase,Project team (self-reported),3,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+58,VG/2315363_cat,Project team (self-reported),3,PD-MC,Shape-Aware,Surface-PMC,ABC,PD-MC + Shape-Aware + Surface-PMC,Comparably poor,2,2,2
+59,VG/1159934_sofa,Project team (self-reported),3,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+60,VG/1593260_motorbike,Project team (self-reported),3,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+61,COCOA/COCO_val2014_000000108303_plate,Project team (self-reported),3,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Identity or context,0,0,6
+62,VG/2353562_stopsign,Project team (self-reported),3,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+63,VG/2351723_duck,Project team (self-reported),3,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+64,COCOA/COCO_val2014_000000013991_metalpot,Project team (self-reported),3,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+65,VG/2352626_fan,Project team (self-reported),3,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Fewer artifacts or duplicates,6,0,0
+66,free_images/wallet-3548021_640_wallet,Project team (self-reported),3,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Fewer artifacts or duplicates,0,0,6
+67,VG/2351375_keyboard,Project team (self-reported),3,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+68,VG/2351929_panda,Project team (self-reported),3,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+69,VG/2316648_bowl,Project team (self-reported),3,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Identity or context,0,0,6
+70,VG/2315833_chair,Project team (self-reported),3,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+71,COCOA/COCO_train2014_000000387442_woodentray,Project team (self-reported),3,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+72,VG/2316285_bird,Project team (self-reported),3,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+73,VG/150318_church,Project team (self-reported),4,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+74,VG/2316193_whiteplate,Project team (self-reported),4,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+75,COCOA/COCO_train2014_000000443829_whiteplate,Project team (self-reported),4,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Identity or context,6,0,0
+76,laion/000005546_disposablecup,Project team (self-reported),4,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Fewer artifacts or duplicates,0,6,0
+77,COCOA/COCO_test2014_000000285113_scissors,Project team (self-reported),4,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+78,COCOA/COCO_train2014_000000493365_sofa,Project team (self-reported),4,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+79,VG/712966_printer,Project team (self-reported),4,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+80,VG/713387_whiteplate,Project team (self-reported),4,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+81,VG/2352710_chocolatedoughnut,Project team (self-reported),4,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Surface continuity,6,0,0
+82,VG/2316525_refrigerator,Project team (self-reported),4,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+83,laion/000007254_bed,Project team (self-reported),4,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Identity or context,0,6,0
+84,free_images/wheelchair-1595794_640_wheelchair,Project team (self-reported),4,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+85,VG/2321446_banana,Project team (self-reported),4,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+86,VG/2320374_umbrella,Project team (self-reported),4,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+87,free_images/pexels-indraprojectsofficial-28545167_radio,Project team (self-reported),4,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+88,laion/000000115_violin,Project team (self-reported),4,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+89,COCOA/COCO_train2014_000000162977_toilet,Project team (self-reported),4,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+90,free_images/flowers-8991384_640_vase,Project team (self-reported),4,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Fewer artifacts or duplicates,6,0,0
+91,VG/286059_teddybear,Project team (self-reported),4,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+92,VG/2320565_cat,Project team (self-reported),4,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+93,VG/2350871_birthdaycake,Project team (self-reported),4,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+94,laion/000003454_table,Project team (self-reported),4,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+95,VG/2350925_cat,Project team (self-reported),4,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Identity or context,0,6,0
+96,COCOA/COCO_val2014_000000581206_whitetray,Project team (self-reported),4,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+97,VG/713015_chair,Project team (self-reported),5,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Fewer artifacts or duplicates,0,6,0
+98,COCOA/COCO_train2014_000000453417_bathtub,Project team (self-reported),5,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+99,COCOA/COCO_train2014_000000052433_fish,Project team (self-reported),5,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Identity or context,0,0,6
+100,VG/2321515_horse,Project team (self-reported),5,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+101,VG/2350532_motorcycle,Project team (self-reported),5,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+102,COCOA/COCO_train2014_000000024849_stove,Project team (self-reported),5,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+103,COCOA/COCO_train2014_000000087040_toilet,Project team (self-reported),5,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+104,free_images/pexels-kelly-1179532-28287998_electricguitar,Project team (self-reported),5,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+105,VG/2315497_horse,Project team (self-reported),5,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+106,COCOA/COCO_train2014_000000018377_bakingtray,Project team (self-reported),5,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+107,VG/2317264_stopsign,Project team (self-reported),5,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+108,COCOA/COCO_val2014_000000069884_table,Project team (self-reported),5,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+109,COCOA/COCO_val2014_000000166805_plate,Project team (self-reported),5,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+110,COCOA/COCO_val2014_000000143450_plate,Project team (self-reported),5,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+111,VG/2351102_airplane,Project team (self-reported),5,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Identity or context,6,0,0
+112,VG/2351487_sheep,Project team (self-reported),5,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+113,free_images/woman-8920944_640_ship,Project team (self-reported),5,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Identity or context,0,0,6
+114,free_images/computer-5837248_640_cup,Project team (self-reported),5,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+115,VG/2316983_bus,Project team (self-reported),5,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+116,VG/2320641_cup,Project team (self-reported),5,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+117,VG/43_television,Project team (self-reported),5,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Fewer artifacts or duplicates,6,0,0
+118,laion/000008203_chair,Project team (self-reported),5,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+119,VG/2351866_banana,Project team (self-reported),5,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+120,free_images/pexels-witheline-27442491_cow,Project team (self-reported),5,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Fewer artifacts or duplicates,0,6,0
+121,free_images/pexels-esrakorkmaz-14516753_rollingpin,Project team (self-reported),6,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+122,VG/2317874_umbrella,Project team (self-reported),6,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Identity or context,6,0,0
+123,VG/2322857_mouse,Project team (self-reported),6,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+124,COCOA/COCO_train2014_000000014049_papertray,Project team (self-reported),6,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+125,VG/61563_whitecar,Project team (self-reported),6,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+126,COCOA/COCO_val2014_000000208549_cow,Project team (self-reported),6,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Identity or context,0,0,6
+127,VG/2353944_elephant,Project team (self-reported),6,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+128,free_images/hoai-thanh-c9rcpauXrPs-unsplash_sofa,Project team (self-reported),6,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+129,COCOA/COCO_test2014_000000100351_toilet,Project team (self-reported),6,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+130,VG/2316837_bench,Project team (self-reported),6,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+131,laion/000013230_bicycle,Project team (self-reported),6,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+132,free_images/pexels-rahimegul-28483335_teapot,Project team (self-reported),6,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+133,VG/285627_keyboard,Project team (self-reported),6,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+134,VG/2315938_car,Project team (self-reported),6,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+135,VG/2322199_bus,Project team (self-reported),6,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+136,COCOA/COCO_train2014_000000294775_plate,Project team (self-reported),6,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+137,free_images/architect-1080592_640_house,Project team (self-reported),6,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Identity or context,6,0,0
+138,VG/2320825_bookshelf,Project team (self-reported),6,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+139,laion/000010017_chair,Project team (self-reported),6,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Identity or context,0,0,6
+140,VG/713936_sofa,Project team (self-reported),6,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+141,free_images/pexels-erika-andrade-1358382831-28347063_plate,Project team (self-reported),6,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+142,VG/2321692_wardrobe,Project team (self-reported),6,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+143,VG/2352661_airplane,Project team (self-reported),6,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+144,VG/1159654_browndog,Project team (self-reported),6,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+145,VG/1592592_pizzatray,Project team (self-reported),7,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+146,VG/713635_pinkhouse,Project team (self-reported),7,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Identity or context,6,0,0
+147,VG/2321705_remotor,Project team (self-reported),7,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+148,free_images/coins-1015125_640_calculator,Project team (self-reported),7,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+149,VG/2322403_glasscup,Project team (self-reported),7,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+150,free_images/pexels-rahimegul-26926769_basket,Project team (self-reported),7,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+151,VG/2319568_redbus,Project team (self-reported),7,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+152,VG/2316336_laptop,Project team (self-reported),7,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+153,VG/2351168_umbrella,Project team (self-reported),7,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+154,COCOA/COCO_train2014_000000113326_yellowcuttingboard,Project team (self-reported),7,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+155,COCOA/COCO_val2014_000000149222_keyboard,Project team (self-reported),7,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+156,COCOA/COCO_train2014_000000193707_cow,Project team (self-reported),7,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Identity or context,0,6,0
+157,COCOA/COCO_train2014_000000020809_woodenbookshelf,Project team (self-reported),7,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+158,laion/000009705_truck,Project team (self-reported),7,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+159,laion/000014149_elephant,Project team (self-reported),7,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+160,VG/2353819_airplane,Project team (self-reported),7,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+161,free_images/samsung-memory-l_p4pay8CTM-unsplash_laptop,Project team (self-reported),7,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+162,VG/2350270_baseballbat,Project team (self-reported),7,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Identity or context,6,0,0
+163,COCOA/COCO_train2014_000000333684_bench,Project team (self-reported),7,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+164,laion/000006796_globe,Project team (self-reported),7,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+165,COCOA/COCO_val2014_000000579900_yellowplate,Project team (self-reported),7,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+166,free_images/marbled-white-8143238_640_butterfly,Project team (self-reported),7,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Fewer artifacts or duplicates,0,6,0
+167,COCOA/COCO_train2014_000000520342_car,Project team (self-reported),7,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+168,COCOA/COCO_val2014_000000238866_bakingtray,Project team (self-reported),7,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Identity or context,0,6,0
+169,COCOA/COCO_train2014_000000168963_cat,Project team (self-reported),8,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+170,VG/2320329_whitetable,Project team (self-reported),8,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+171,laion/000014853_box,Project team (self-reported),8,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+172,VG/2320812_plate,Project team (self-reported),8,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+173,COCOA/COCO_train2014_000000437537_cat,Project team (self-reported),8,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+174,COCOA/COCO_val2014_000000317480_chair,Project team (self-reported),8,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+175,COCOA/COCO_train2014_000000024125_whiteplate,Project team (self-reported),8,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Identity or context,0,0,6
+176,VG/2351083_cap,Project team (self-reported),8,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+177,COCOA/COCO_val2014_000000328030_toyhockeystick,Project team (self-reported),8,Surface-PMC,PD-MC,Shape-Aware,ABC,Surface-PMC + PD-MC + Shape-Aware,Visually close,2,2,2
+178,laion/000012631_sofa,Project team (self-reported),8,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+179,VG/2316297_scissors,Project team (self-reported),8,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+180,VG/2351387_cat,Project team (self-reported),8,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+181,VG/2316333_phone,Project team (self-reported),8,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+182,VG/2320359_television,Project team (self-reported),8,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+183,VG/2320715_cat,Project team (self-reported),8,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+184,VG/2353226_airplane,Project team (self-reported),8,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+185,COCOA/COCO_val2014_000000371782_teddybear,Project team (self-reported),8,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+186,COCOA/COCO_train2014_000000238615_paperbag,Project team (self-reported),8,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Surface continuity,6,0,0
+187,VG/2316957_umbrella,Project team (self-reported),8,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+188,COCOA/COCO_train2014_000000238453_cat,Project team (self-reported),8,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Identity or context,6,0,0
+189,VG/1159292_microwave,Project team (self-reported),8,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+190,VG/2353732_keyboard,Project team (self-reported),8,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+191,VG/2319688_teddybear,Project team (self-reported),8,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Surface continuity,0,6,0
+192,free_images/pexels-erika-andrade-1358382831-28347063_laptop,Project team (self-reported),8,PD-MC,Surface-PMC,Shape-Aware,BC,Surface-PMC + Shape-Aware,Visually close,0,3,3
+193,COCOA/COCO_val2014_000000222317_sofa,Project team (self-reported),9,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+194,COCOA/COCO_train2014_000000206656_cat,Project team (self-reported),9,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+195,COCOA/COCO_train2014_000000096070_ironpot,Project team (self-reported),9,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Identity or context,0,0,6
+196,COCOA/COCO_train2014_000000024259_truck,Project team (self-reported),9,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+197,COCOA/COCO_train2014_000000101531_pizza,Project team (self-reported),9,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+198,VG/2316323_redball,Project team (self-reported),9,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+199,COCOA/COCO_test2014_000000100806_bicycle,Project team (self-reported),9,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+200,VG/2319437_umbrella,Project team (self-reported),9,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+201,VG/2353901_scissors,Project team (self-reported),9,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+202,VG/2351175_bluecup,Project team (self-reported),9,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+203,VG/2316525_kitchentable,Project team (self-reported),9,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+204,COCOA/COCO_test2014_000000060759_toilet,Project team (self-reported),9,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+205,VG/2317063_bus,Project team (self-reported),9,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+206,VG/2320803_cake,Project team (self-reported),9,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Fewer artifacts or duplicates,6,0,0
+207,free_images/pexels-21zere-1690606874-28074114_chair,Project team (self-reported),9,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+208,VG/1593207_carriage,Project team (self-reported),9,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+209,laion/000012224_guitar,Project team (self-reported),9,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Identity or context,0,0,6
+210,VG/2316975_bus,Project team (self-reported),9,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+211,VG/1159521_pizza,Project team (self-reported),9,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Surface continuity,0,6,0
+212,COCOA/COCO_train2014_000000450381_horse,Project team (self-reported),9,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+213,COCOA/COCO_train2014_000000170902_truck,Project team (self-reported),9,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+214,free_images/pexels-furkanelveren-18091669_newspaper,Project team (self-reported),9,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+215,VG/1592846_bus,Project team (self-reported),9,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+216,VG/61560_surfboard,Project team (self-reported),9,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+217,VG/2321146_woodentray,Project team (self-reported),10,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Identity or context,0,0,6
+218,COCOA/COCO_train2014_000000041649_elephant,Project team (self-reported),10,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+219,COCOA/COCO_train2014_000000021260_whitebowl,Project team (self-reported),10,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+220,COCOA/COCO_train2014_000000021316_cow,Project team (self-reported),10,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Surface continuity,0,6,0
+221,VG/1592865_whitecastle,Project team (self-reported),10,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+222,VG/2317992_whiteplate,Project team (self-reported),10,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+223,COCOA/COCO_train2014_000000190547_toilet,Project team (self-reported),10,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+224,COCOA/COCO_val2014_000000077681_metaltray,Project team (self-reported),10,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Surface continuity,0,6,0
+225,VG/713442_dog,Project team (self-reported),10,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+226,VG/2350569_elephant,Project team (self-reported),10,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Fewer artifacts or duplicates,6,0,0
+227,COCOA/COCO_train2014_000000452088_airplane,Project team (self-reported),10,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+228,COCOA/COCO_val2014_000000069021_sofa,Project team (self-reported),10,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+229,laion/000001117_table,Project team (self-reported),10,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Fewer artifacts or duplicates,0,0,6
+230,VG/2321919_cup,Project team (self-reported),10,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+231,VG/2350254_bus,Project team (self-reported),10,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+232,VG/2352742_skateboard,Project team (self-reported),10,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+233,free_images/sheng-hu-DvBDP1K_Jfo-unsplash_bench,Project team (self-reported),10,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+234,VG/2350993_bluemotorcycle,Project team (self-reported),10,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Identity or context,0,0,6
+235,VG/285758_cat,Project team (self-reported),10,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+236,laion/000003454_tablelamp,Project team (self-reported),10,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+237,VG/2321894_motorbike,Project team (self-reported),10,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+238,COCOA/COCO_val2014_000000098674_bird,Project team (self-reported),10,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Fewer artifacts or duplicates,0,0,6
+239,VG/2318017_bookshelf,Project team (self-reported),10,Surface-PMC,PD-MC,Shape-Aware,AC,Surface-PMC + Shape-Aware,Visually close,0,3,3
+240,VG/2316372_nightstand,Project team (self-reported),10,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+241,VG/2319644_bluetable,Project team (self-reported),11,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+242,COCOA/COCO_val2014_000000312951_clocktower,Project team (self-reported),11,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+243,COCOA/COCO_train2014_000000163068_car,Project team (self-reported),11,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+244,COCOA/COCO_train2014_000000450160_bench,Project team (self-reported),11,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+245,VG/1159735_elephant,Project team (self-reported),11,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+246,VG/2315550_cat,Project team (self-reported),11,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+247,free_images/pexels-umutart-18241047_car,Project team (self-reported),11,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+248,free_images/violin-1617972_640_chair,Project team (self-reported),11,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+249,VG/2318436_cat,Project team (self-reported),11,Surface-PMC,Shape-Aware,PD-MC,ABC,Surface-PMC + Shape-Aware + PD-MC,Comparably poor,2,2,2
+250,VG/2321653_redbus,Project team (self-reported),11,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+251,VG/2317288_cat,Project team (self-reported),11,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+252,COCOA/COCO_val2014_000000529256_bed,Project team (self-reported),11,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Identity or context,6,0,0
+253,COCOA/COCO_val2014_000000289716_redbag,Project team (self-reported),11,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+254,VG/2319323_cat,Project team (self-reported),11,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+255,VG/2319137_horse,Project team (self-reported),11,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+256,free_images/cat-8446390_640_cat,Project team (self-reported),11,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Surface continuity,6,0,0
+257,laion/000009807_whiteboard,Project team (self-reported),11,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Fewer artifacts or duplicates,6,0,0
+258,VG/2353680_umbrella,Project team (self-reported),11,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+259,VG/2317271_phone,Project team (self-reported),11,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+260,VG/2352352_laptop,Project team (self-reported),11,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+261,laion/000013580_woodentable,Project team (self-reported),11,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+262,VG/2353043_TV,Project team (self-reported),11,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+263,VG/285980_redpepper,Project team (self-reported),11,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Surface continuity,0,0,6
+264,VG/1592924_motorbike,Project team (self-reported),11,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+265,VG/2351300_bench,Project team (self-reported),12,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+266,VG/1592901_teddybear,Project team (self-reported),12,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Fewer artifacts or duplicates,0,0,6
+267,COCOA/COCO_train2014_000000206371_toilet,Project team (self-reported),12,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+268,VG/2321768_cabinet,Project team (self-reported),12,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+269,VG/2350854_horse,Project team (self-reported),12,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+270,VG/2322726_cat,Project team (self-reported),12,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Fewer artifacts or duplicates,6,0,0
+271,VG/150331_bus,Project team (self-reported),12,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+272,COCOA/COCO_test2014_000000014909_glassroundtable,Project team (self-reported),12,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+273,VG/2317157_heatingradiator,Project team (self-reported),12,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Surface continuity,0,0,6
+274,COCOA/COCO_train2014_000000168116_flower,Project team (self-reported),12,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+275,VG/285638_scissors,Project team (self-reported),12,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+276,free_images/pizza-4952534_640_pizza,Project team (self-reported),12,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+277,VG/2317376_scissors,Project team (self-reported),12,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+278,VG/2316398_surfingboard,Project team (self-reported),12,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+279,VG/2353859_horse,Project team (self-reported),12,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+280,VG/2353125_cat,Project team (self-reported),12,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+281,COCOA/COCO_train2014_000000024861_dog,Project team (self-reported),12,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+282,VG/2322127_sink,Project team (self-reported),12,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+283,free_images/time-5193038_640_cup,Project team (self-reported),12,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+284,VG/2320210_cat,Project team (self-reported),12,Shape-Aware,PD-MC,Surface-PMC,ABC,Shape-Aware + PD-MC + Surface-PMC,Comparably poor,2,2,2
+285,laion/000011196_car,Project team (self-reported),12,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+286,VG/2317331_bluesofa,Project team (self-reported),12,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+287,VG/1159707_redvan,Project team (self-reported),12,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+288,VG/2317094_umbrella,Project team (self-reported),12,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+289,COCOA/COCO_train2014_000000084214_displayscreen,Project team (self-reported),13,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+290,free_images/kateryna-hliznitsova-3302w_-8lcM-unsplash_book,Project team (self-reported),13,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+291,VG/2317418_laptop,Project team (self-reported),13,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Surface continuity,0,0,6
+292,free_images/horse-6577968_640_horse,Project team (self-reported),13,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Fewer artifacts or duplicates,6,0,0
+293,COCOA/COCO_train2014_000000021320_refrigerator,Project team (self-reported),13,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+294,VG/2315970_laptop,Project team (self-reported),13,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+295,COCOA/COCO_train2014_000000195058_table,Project team (self-reported),13,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+296,free_images/compass-5261062_640_compass,Project team (self-reported),13,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+297,VG/1160152_redsofa,Project team (self-reported),13,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+298,free_images/ekaterina-bogdan-vKN3F8zHQkY-unsplash_car,Project team (self-reported),13,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+299,COCOA/COCO_train2014_000000024149_laptop,Project team (self-reported),13,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+300,COCOA/COCO_test2014_000000009883_sink,Project team (self-reported),13,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+301,COCOA/COCO_train2014_000000115642_blackbag,Project team (self-reported),13,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+302,VG/2318301_refrigerator,Project team (self-reported),13,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+303,VG/1160023_whitebus,Project team (self-reported),13,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+304,VG/1592819_bus,Project team (self-reported),13,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+305,VG/2321719_surfingboard,Project team (self-reported),13,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Surface continuity,0,0,6
+306,VG/2317766_yellownotebook,Project team (self-reported),13,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Surface continuity,0,6,0
+307,laion/000009685_chair,Project team (self-reported),13,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+308,VG/2315780_whiteplate,Project team (self-reported),13,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Identity or context,6,0,0
+309,COCOA/COCO_test2014_000000296835_book,Project team (self-reported),13,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+310,free_images/deer-9018759_640_deer,Project team (self-reported),13,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+311,VG/2352757_surfboard,Project team (self-reported),13,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+312,COCOA/COCO_test2014_000000004996_elephant,Project team (self-reported),13,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+313,COCOA/COCO_train2014_000000087040_whitecabinet,Project team (self-reported),14,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+314,VG/2321826_stopsign,Project team (self-reported),14,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+315,VG/2320929_motorbike,Project team (self-reported),14,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+316,COCOA/COCO_train2014_000000475578_metalplate,Project team (self-reported),14,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Identity or context,0,0,6
+317,VG/2316672_cup,Project team (self-reported),14,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+318,VG/2320317_bus,Project team (self-reported),14,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Identity or context,6,0,0
+319,VG/2353014_giraffe,Project team (self-reported),14,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+320,COCOA/COCO_train2014_000000037566_sofa,Project team (self-reported),14,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+321,laion/000015393_sunflower,Project team (self-reported),14,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+322,COCOA/COCO_train2014_000000543470_pizzaplate,Project team (self-reported),14,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Identity or context,0,0,6
+323,VG/2315549_cat,Project team (self-reported),14,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+324,VG/2322115_bus,Project team (self-reported),14,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+325,VG/2321580_whitecar,Project team (self-reported),14,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+326,COCOA/COCO_test2014_000000109499_cat,Project team (self-reported),14,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+327,VG/285889_plate,Project team (self-reported),14,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+328,VG/150257_banana,Project team (self-reported),14,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+329,VG/61578_blueumbrella,Project team (self-reported),14,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+330,free_images/bear-8845470_640_bear,Project team (self-reported),14,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+331,laion/000010227_house,Project team (self-reported),14,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+332,VG/2317855_bluesofa,Project team (self-reported),14,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+333,VG/2316180_surfingboard,Project team (self-reported),14,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+334,COCOA/COCO_train2014_000000116677_displayscreen,Project team (self-reported),14,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+335,COCOA/COCO_train2014_000000362365_bear,Project team (self-reported),14,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Surface continuity,0,6,0
+336,VG/2317992_fork,Project team (self-reported),14,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+337,COCOA/COCO_train2014_000000238117_blueplane,Project team (self-reported),15,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+338,VG/2322501_greenbus,Project team (self-reported),15,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+339,VG/713178_zebra,Project team (self-reported),15,PD-MC,Surface-PMC,Shape-Aware,ABC,PD-MC + Surface-PMC + Shape-Aware,Comparably poor,2,2,2
+340,VG/2352022_giraffe,Project team (self-reported),15,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+341,laion/000015608_fork,Project team (self-reported),15,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+342,VG/2320498_boat,Project team (self-reported),15,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+343,VG/2353414_motorcycle,Project team (self-reported),15,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Identity or context,0,6,0
+344,VG/2351718_elephant,Project team (self-reported),15,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+345,VG/2320026_brownhorse,Project team (self-reported),15,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+346,VG/2320055_laptop,Project team (self-reported),15,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+347,COCOA/COCO_train2014_000000387442_whiteplate,Project team (self-reported),15,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+348,VG/2322420_cat,Project team (self-reported),15,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Surface continuity,6,0,0
+349,COCOA/COCO_train2014_000000013468_plate,Project team (self-reported),15,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+350,VG/2351903_bear,Project team (self-reported),15,Surface-PMC,Shape-Aware,PD-MC,ABC,Surface-PMC + Shape-Aware + PD-MC,Visually close,2,2,2
+351,VG/2322251_dog,Project team (self-reported),15,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+352,laion/000015855_truck,Project team (self-reported),15,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+353,VG/1159300_redvan,Project team (self-reported),15,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+354,VG/2353075_bluecar,Project team (self-reported),15,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+355,VG/2321349_bed,Project team (self-reported),15,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+356,COCOA/COCO_train2014_000000314893_bicycle,Project team (self-reported),15,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+357,COCOA/COCO_train2014_000000070239_tableontheright,Project team (self-reported),15,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+358,VG/2321182_zebra,Project team (self-reported),15,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+359,COCOA/COCO_val2014_000000206620_metaltray,Project team (self-reported),15,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Identity or context,6,0,0
+360,COCOA/COCO_train2014_000000454072_plate,Project team (self-reported),15,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Identity or context,0,0,6
+361,VG/2351653_horse,Project team (self-reported),16,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Fewer artifacts or duplicates,0,0,6
+362,COCOA/COCO_val2014_000000528084_redsmallbasin,Project team (self-reported),16,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+363,COCOA/COCO_train2014_000000417701_bus,Project team (self-reported),16,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+364,COCOA/COCO_test2014_000000146037_house,Project team (self-reported),16,Surface-PMC,PD-MC,Shape-Aware,ABC,Surface-PMC + PD-MC + Shape-Aware,Comparably poor,2,2,2
+365,VG/2321484_reddesk,Project team (self-reported),16,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+366,free_images/pexels-betul-1793145775-28318918_book,Project team (self-reported),16,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+367,VG/2316300_cellphone,Project team (self-reported),16,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+368,COCOA/COCO_val2014_000000581593_whitetray,Project team (self-reported),16,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+369,VG/2353169_giraffe,Project team (self-reported),16,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+370,COCOA/COCO_val2014_000000555920_plate,Project team (self-reported),16,Surface-PMC,Shape-Aware,PD-MC,ABC,Surface-PMC + Shape-Aware + PD-MC,Visually close,2,2,2
+371,laion/000011964_sofa,Project team (self-reported),16,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+372,COCOA/COCO_val2014_000000174113_microwave,Project team (self-reported),16,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+373,VG/2351620_refrigerator,Project team (self-reported),16,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+374,COCOA/COCO_train2014_000000018072_cat,Project team (self-reported),16,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+375,COCOA/COCO_train2014_000000092066_WaterCube,Project team (self-reported),16,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+376,VG/2316684_buiding,Project team (self-reported),16,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+377,COCOA/COCO_test2014_000000296835_toothbrush,Project team (self-reported),16,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+378,laion/000009340_house,Project team (self-reported),16,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Surface continuity,0,6,0
+379,free_images/gift-4669449_640_giftbox,Project team (self-reported),16,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Surface continuity,6,0,0
+380,VG/1592968_whitebus,Project team (self-reported),16,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+381,COCOA/COCO_val2014_000000580555_whiteplate,Project team (self-reported),16,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+382,VG/2317331_bookshelf,Project team (self-reported),16,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+383,laion/000000505_giftbox,Project team (self-reported),16,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+384,VG/1990_closet,Project team (self-reported),16,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+385,COCOA/COCO_train2014_000000182020_grayscarfontheleft,Project team (self-reported),17,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+386,COCOA/COCO_train2014_000000253265_laptop,Project team (self-reported),17,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+387,VG/2352743_laptop,Project team (self-reported),17,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+388,COCOA/COCO_train2014_000000276444_zebra,Project team (self-reported),17,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+389,COCOA/COCO_train2014_000000153202_laptop,Project team (self-reported),17,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+390,VG/2352594_bench,Project team (self-reported),17,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+391,VG/1592126_blackcar,Project team (self-reported),17,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+392,laion/000005614_chair,Project team (self-reported),17,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+393,VG/1159940_plane,Project team (self-reported),17,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+394,VG/2352807_car,Project team (self-reported),17,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+395,free_images/pexels-dejiprince-28231061_ladder,Project team (self-reported),17,Shape-Aware,Surface-PMC,PD-MC,ABC,Shape-Aware + Surface-PMC + PD-MC,Visually close,2,2,2
+396,VG/2352782_dog,Project team (self-reported),17,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+397,VG/2317458_giraffe,Project team (self-reported),17,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+398,COCOA/COCO_train2014_000000020031_bluetoilet,Project team (self-reported),17,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+399,VG/2321584_elephant,Project team (self-reported),17,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+400,VG/2350835_skateboard,Project team (self-reported),17,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+401,VG/2350329_knife,Project team (self-reported),17,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+402,VG/2315747_fork,Project team (self-reported),17,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+403,VG/2322429_elephant,Project team (self-reported),17,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+404,COCOA/COCO_train2014_000000449313_greentable,Project team (self-reported),17,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+405,VG/2352952_airplane,Project team (self-reported),17,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+406,laion/000016446_milkjar,Project team (self-reported),17,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+407,VG/2320305_cat,Project team (self-reported),17,Shape-Aware,Surface-PMC,PD-MC,BC,Surface-PMC + PD-MC,Visually close,3,3,0
+408,VG/713259_redbus,Project team (self-reported),17,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+409,COCOA/COCO_train2014_000000527073_redframe,Project team (self-reported),18,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+410,VG/1159594_bus,Project team (self-reported),18,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+411,VG/2320693_dog,Project team (self-reported),18,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Identity or context,0,0,6
+412,COCOA/COCO_train2014_000000065504_plate,Project team (self-reported),18,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+413,VG/2315642_horse,Project team (self-reported),18,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+414,COCOA/COCO_train2014_000000020039_house,Project team (self-reported),18,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+415,VG/2317165_car,Project team (self-reported),18,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+416,COCOA/COCO_train2014_000000327563_monkey,Project team (self-reported),18,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+417,VG/2353796_microwave,Project team (self-reported),18,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+418,VG/2319542_remotor,Project team (self-reported),18,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+419,VG/1159989_bed,Project team (self-reported),18,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Identity or context,0,0,6
+420,COCOA/COCO_train2014_000000111103_metaltable,Project team (self-reported),18,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+421,VG/713576_blackloudspeakerbox,Project team (self-reported),18,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+422,free_images/pavel-moiseev-QrwFxzmvsYc-unsplash_motorcycle,Project team (self-reported),18,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+423,laion/000012326_car,Project team (self-reported),18,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+424,laion/000016025_bicycle,Project team (self-reported),18,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+425,VG/2316400_motorbike,Project team (self-reported),18,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Surface continuity,6,0,0
+426,VG/2322572_motorbike,Project team (self-reported),18,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+427,COCOA/COCO_train2014_000000449844_fork,Project team (self-reported),18,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+428,VG/2318268_plate,Project team (self-reported),18,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+429,VG/1159909_desk,Project team (self-reported),18,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+430,COCOA/COCO_val2014_000000331807_cuttingboard,Project team (self-reported),18,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Surface continuity,6,0,0
+431,VG/2350193_airplane,Project team (self-reported),18,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+432,VG/2352777_elephant,Project team (self-reported),18,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+433,COCOA/COCO_val2014_000000581402_whitetray,Project team (self-reported),19,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+434,VG/1593022_redsofa,Project team (self-reported),19,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+435,COCOA/COCO_train2014_000000432448_plate,Project team (self-reported),19,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+436,COCOA/COCO_train2014_000000020677_bowl,Project team (self-reported),19,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+437,free_images/wolf-8966849_640_wolf,Project team (self-reported),19,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Surface continuity,0,6,0
+438,COCOA/COCO_test2014_000000073268_elephant,Project team (self-reported),19,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+439,COCOA/COCO_train2014_000000039716_cat,Project team (self-reported),19,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+440,VG/2353235_refrigerator,Project team (self-reported),19,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+441,COCOA/COCO_train2014_000000277718_plate,Project team (self-reported),19,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+442,VG/2351260_horse,Project team (self-reported),19,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+443,VG/2352072_bench,Project team (self-reported),19,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+444,laion/000001988_house,Project team (self-reported),19,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+445,VG/2350340_baseballbat,Project team (self-reported),19,PD-MC,Shape-Aware,Surface-PMC,BC,Shape-Aware + Surface-PMC,Visually close,0,3,3
+446,COCOA/COCO_val2014_000000052290_cat,Project team (self-reported),19,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+447,COCOA/COCO_train2014_000000147392_bed,Project team (self-reported),19,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Fewer artifacts or duplicates,0,6,0
+448,VG/2351769_fork,Project team (self-reported),19,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+449,COCOA/COCO_train2014_000000051281_cat,Project team (self-reported),19,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+450,free_images/pexels-rahimegul-18361797_motorcycle,Project team (self-reported),19,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+451,laion/000003454_chair,Project team (self-reported),19,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+452,COCOA/COCO_train2014_000000020599_ironpot,Project team (self-reported),19,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+453,free_images/time-5193038_640_glasses,Project team (self-reported),19,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+454,VG/2318428_blueplate,Project team (self-reported),19,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+455,VG/1591820_telephonebooth,Project team (self-reported),19,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+456,VG/2316904_bench,Project team (self-reported),19,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+457,COCOA/COCO_val2014_000000069884_doll,Project team (self-reported),20,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+458,VG/2320046_snowboard,Project team (self-reported),20,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+459,laion/000000636_car,Project team (self-reported),20,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+460,VG/2352070_bed,Project team (self-reported),20,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+461,COCOA/COCO_val2014_000000497568_airplane,Project team (self-reported),20,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+462,VG/2352864_building,Project team (self-reported),20,PD-MC,Shape-Aware,Surface-PMC,BC,Shape-Aware + Surface-PMC,Visually close,0,3,3
+463,COCOA/COCO_train2014_000000527908_sofa,Project team (self-reported),20,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+464,laion/000019718_dog,Project team (self-reported),20,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+465,COCOA/COCO_train2014_000000173150_plate,Project team (self-reported),20,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+466,VG/2319995_bus,Project team (self-reported),20,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+467,laion/000019713_book,Project team (self-reported),20,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Identity or context,0,6,0
+468,free_images/mahdi-chaghari-I_BMWfKygmY-unsplash_chair,Project team (self-reported),20,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+469,laion/000018075_piano,Project team (self-reported),20,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+470,VG/1592244_motorbike,Project team (self-reported),20,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+471,VG/2354069_tram,Project team (self-reported),20,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+472,COCOA/COCO_train2014_000000437537_chair,Project team (self-reported),20,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+473,COCOA/COCO_val2014_000000579008_pool,Project team (self-reported),20,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+474,COCOA/COCO_val2014_000000090707_whiteplate,Project team (self-reported),20,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+475,COCOA/COCO_train2014_000000018584_BigBen,Project team (self-reported),20,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+476,free_images/pexels-erika-andrade-1358382831-28347061_magazine,Project team (self-reported),20,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Identity or context,6,0,0
+477,VG/2318834_plate,Project team (self-reported),20,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+478,VG/2318560_plate,Project team (self-reported),20,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+479,VG/61549_elephant,Project team (self-reported),20,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+480,COCOA/COCO_train2014_000000062591_whiteplate,Project team (self-reported),20,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Identity or context,6,0,0
+481,VG/2322145_zebra,Project team (self-reported),21,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+482,COCOA/COCO_train2014_000000021345_cat,Project team (self-reported),21,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+483,VG/1159750_refrigerator,Project team (self-reported),21,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+484,COCOA/COCO_val2014_000000264976_toilet,Project team (self-reported),21,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+485,VG/2353929_toilet,Project team (self-reported),21,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+486,laion/000012713_saxophone,Project team (self-reported),21,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+487,VG/2319409_bed,Project team (self-reported),21,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Fewer artifacts or duplicates,0,0,6
+488,COCOA/COCO_val2014_000000126914_plate,Project team (self-reported),21,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+489,free_images/pexels-rlldied-11859805_chair,Project team (self-reported),21,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+490,VG/2316160_brownsofa,Project team (self-reported),21,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+491,VG/2316948_whiteplate,Project team (self-reported),21,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+492,VG/2317157_babycot,Project team (self-reported),21,PD-MC,Surface-PMC,Shape-Aware,?,Cannot judge,Unclear evidence,0,0,0
+493,COCOA/COCO_val2014_000000426075_zebra,Project team (self-reported),21,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+494,VG/2350590_cat,Project team (self-reported),21,PD-MC,Surface-PMC,Shape-Aware,BC,Surface-PMC + Shape-Aware,Visually close,0,3,3
+495,VG/2322146_television,Project team (self-reported),21,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+496,COCOA/COCO_train2014_000000233434_bed,Project team (self-reported),21,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+497,VG/2352721_bus,Project team (self-reported),21,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+498,VG/2321706_keyboard,Project team (self-reported),21,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+499,VG/2320820_keyboard,Project team (self-reported),21,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+500,VG/2350192_laptop,Project team (self-reported),21,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+501,VG/713399_computerscreen,Project team (self-reported),21,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+502,COCOA/COCO_test2014_000000072388_bamboohat,Project team (self-reported),21,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+503,VG/2350999_bus,Project team (self-reported),21,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+504,COCOA/COCO_train2014_000000108113_dog,Project team (self-reported),21,Surface-PMC,Shape-Aware,PD-MC,?,Cannot judge,Unclear evidence,0,0,0
+505,COCOA/COCO_train2014_000000402507_redplate,Project team (self-reported),22,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Surface continuity,0,6,0
+506,COCOA/COCO_train2014_000000142428_horse,Project team (self-reported),22,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+507,VG/2320443_motorbike,Project team (self-reported),22,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+508,VG/2353946_teddydogtoy,Project team (self-reported),22,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+509,VG/2317594_horse,Project team (self-reported),22,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+510,VG/2320719_surfingboard,Project team (self-reported),22,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+511,COCOA/COCO_train2014_000000428834_horse,Project team (self-reported),22,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Surface continuity,0,0,6
+512,VG/2351609_laptop,Project team (self-reported),22,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+513,VG/1159946_bus,Project team (self-reported),22,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+514,free_images/european-shorthair-8136129_640_cat,Project team (self-reported),22,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Identity or context,6,0,0
+515,COCOA/COCO_train2014_000000040068_refrigerator,Project team (self-reported),22,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+516,COCOA/COCO_train2014_000000527477_airplane,Project team (self-reported),22,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+517,COCOA/COCO_train2014_000000020013_bench,Project team (self-reported),22,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+518,COCOA/COCO_val2014_000000013980_plate,Project team (self-reported),22,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Fewer artifacts or duplicates,6,0,0
+519,VG/713422_blackbag,Project team (self-reported),22,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+520,COCOA/COCO_test2014_000000220612_elephant,Project team (self-reported),22,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+521,VG/2318372_horse,Project team (self-reported),22,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+522,VG/2350092_bus,Project team (self-reported),22,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+523,free_images/pexels-ekrulila-20123614_coffeecup,Project team (self-reported),22,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+524,laion/000016434_knife,Project team (self-reported),22,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+525,free_images/white-cockatoo-7985434_640_cockatoo,Project team (self-reported),22,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+526,VG/2319238_teddybear,Project team (self-reported),22,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+527,COCOA/COCO_train2014_000000379914_whiteplate,Project team (self-reported),22,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+528,COCOA/COCO_train2014_000000009016_sofa,Project team (self-reported),22,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+529,COCOA/COCO_test2014_000000005285_horse,Project team (self-reported),23,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+530,COCOA/COCO_train2014_000000036523_laptop,Project team (self-reported),23,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+531,VG/2317039_television,Project team (self-reported),23,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Fewer artifacts or duplicates,0,6,0
+532,COCOA/COCO_train2014_000000024436_table,Project team (self-reported),23,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+533,free_images/samsung-memory-fxKvHGDICcQ-unsplash_screwdriver,Project team (self-reported),23,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+534,COCOA/COCO_train2014_000000050846_papertray,Project team (self-reported),23,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+535,VG/1592868_cabinet,Project team (self-reported),23,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+536,free_images/koala-8874351_640_koala,Project team (self-reported),23,Shape-Aware,PD-MC,Surface-PMC,ABC,Shape-Aware + PD-MC + Surface-PMC,Comparably poor,2,2,2
+537,COCOA/COCO_train2014_000000237003_bakingtray,Project team (self-reported),23,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+538,COCOA/COCO_train2014_000000203778_keyboard,Project team (self-reported),23,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+539,free_images/tv-set-4308537_640_TV,Project team (self-reported),23,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Fewer artifacts or duplicates,0,6,0
+540,laion/000011786_motorcycle,Project team (self-reported),23,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+541,VG/498148_table,Project team (self-reported),23,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+542,COCOA/COCO_train2014_000000196299_laptop,Project team (self-reported),23,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+543,COCOA/COCO_train2014_000000397473_firehydrant,Project team (self-reported),23,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Fewer artifacts or duplicates,0,6,0
+544,COCOA/COCO_train2014_000000019994_bluesofa,Project team (self-reported),23,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+545,COCOA/COCO_train2014_000000395170_blacksuitcase,Project team (self-reported),23,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+546,VG/2352634_car,Project team (self-reported),23,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+547,VG/2320229_cat,Project team (self-reported),23,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+548,VG/2317361_blacksofa,Project team (self-reported),23,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+549,VG/2322180_teddybear,Project team (self-reported),23,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+550,VG/1592205_plane,Project team (self-reported),23,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+551,VG/150531_blackcurtain,Project team (self-reported),23,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Fewer artifacts or duplicates,6,0,0
+552,VG/2317090_car,Project team (self-reported),23,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+553,laion/000008901_belt,Project team (self-reported),24,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+554,VG/2322009_bed,Project team (self-reported),24,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Surface continuity,0,6,0
+555,laion/000016771_pizza,Project team (self-reported),24,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+556,COCOA/COCO_train2014_000000046085_toymicrowave,Project team (self-reported),24,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+557,VG/2319342_chair,Project team (self-reported),24,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+558,VG/2319298_bus,Project team (self-reported),24,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+559,VG/2321151_phone,Project team (self-reported),24,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+560,COCOA/COCO_train2014_000000160463_laptop,Project team (self-reported),24,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+561,COCOA/COCO_train2014_000000022593_blackkeyboard,Project team (self-reported),24,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+562,VG/2320806_sofa,Project team (self-reported),24,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+563,VG/2320693_flyingplate,Project team (self-reported),24,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+564,free_images/samsung-memory-pz67hBsfbJ4-unsplash_laptop,Project team (self-reported),24,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+565,VG/2317626_sheep,Project team (self-reported),24,PD-MC,Surface-PMC,Shape-Aware,AB,PD-MC + Surface-PMC,Visually close,3,3,0
+566,VG/2316816_refrigerator,Project team (self-reported),24,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+567,VG/2353879_laptop,Project team (self-reported),24,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Identity or context,0,6,0
+568,VG/2318499_cat,Project team (self-reported),24,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+569,laion/000011973_winebottle,Project team (self-reported),24,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+570,COCOA/COCO_train2014_000000190360_car,Project team (self-reported),24,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+571,VG/2316823_horse,Project team (self-reported),24,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+572,free_images/camera-8031914_640_camera,Project team (self-reported),24,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+573,COCOA/COCO_train2014_000000479467_toilet,Project team (self-reported),24,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Identity or context,0,6,0
+574,free_images/pexels-valeriya-27546062_winebottle,Project team (self-reported),24,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+575,VG/713474_tricycle,Project team (self-reported),24,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+576,VG/2322622_redbus,Project team (self-reported),24,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+577,VG/2316720_bench,Project team (self-reported),25,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+578,VG/2317195_elephant,Project team (self-reported),25,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+579,VG/2322118_pineapple,Project team (self-reported),25,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+580,COCOA/COCO_train2014_000000193166_car,Project team (self-reported),25,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Fewer artifacts or duplicates,0,6,0
+581,VG/2316208_motorbike,Project team (self-reported),25,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+582,VG/2322420_laptop,Project team (self-reported),25,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+583,COCOA/COCO_val2014_000000054513_plate,Project team (self-reported),25,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+584,free_images/office-925806_640_laptop,Project team (self-reported),25,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+585,VG/286055_whiteplate,Project team (self-reported),25,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+586,VG/2321470_sofa,Project team (self-reported),25,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+587,VG/1159487_horse,Project team (self-reported),25,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+588,VG/2316770_zebra,Project team (self-reported),25,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+589,COCOA/COCO_val2014_000000066181_photoframe,Project team (self-reported),25,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Identity or context,0,6,0
+590,COCOA/COCO_val2014_000000237399_laptop,Project team (self-reported),25,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+591,COCOA/COCO_train2014_000000521064_banana,Project team (self-reported),25,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+592,VG/2316166_whiteplate,Project team (self-reported),25,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Identity or context,0,0,6
+593,COCOA/COCO_train2014_000000024877_plate,Project team (self-reported),25,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+594,VG/2353408_horse,Project team (self-reported),25,Shape-Aware,PD-MC,Surface-PMC,ABC,Shape-Aware + PD-MC + Surface-PMC,Comparably poor,2,2,2
+595,laion/000012039_bag,Project team (self-reported),25,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+596,laion/000000390_sofa,Project team (self-reported),25,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+597,free_images/khanh-do-gua8iB-f0FM-unsplash_bicycle,Project team (self-reported),25,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+598,VG/285725_sink,Project team (self-reported),25,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+599,VG/1592593_bowl,Project team (self-reported),25,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Identity or context,6,0,0
+600,VG/2351923_bus,Project team (self-reported),25,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+601,COCOA/COCO_train2014_000000042540_patternedtray,Project team (self-reported),26,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+602,COCOA/COCO_train2014_000000412613_zebra,Project team (self-reported),26,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+603,COCOA/COCO_train2014_000000513430_plate,Project team (self-reported),26,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+604,COCOA/COCO_val2014_000000580698_bear,Project team (self-reported),26,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+605,COCOA/COCO_train2014_000000486609_plate,Project team (self-reported),26,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Identity or context,6,0,0
+606,COCOA/COCO_val2014_000000052290_laptop,Project team (self-reported),26,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+607,VG/2315519_cat,Project team (self-reported),26,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Fewer artifacts or duplicates,0,6,0
+608,VG/2350727_sofa,Project team (self-reported),26,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+609,VG/2320765_coffeecup,Project team (self-reported),26,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+610,VG/2319878_chair,Project team (self-reported),26,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+611,VG/2352631_sink,Project team (self-reported),26,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+612,VG/2322337_plane,Project team (self-reported),26,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+613,laion/000017149_cabinet,Project team (self-reported),26,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+614,COCOA/COCO_test2014_000000084508_whitebench,Project team (self-reported),26,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Fewer artifacts or duplicates,0,6,0
+615,COCOA/COCO_train2014_000000085904_whitecabinet,Project team (self-reported),26,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+616,VG/1159278_whitehouse,Project team (self-reported),26,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+617,COCOA/COCO_train2014_000000371598_woodenbarrel,Project team (self-reported),26,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+618,COCOA/COCO_train2014_000000245517_redcoach,Project team (self-reported),26,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+619,COCOA/COCO_val2014_000000381031_whiteplate,Project team (self-reported),26,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+620,COCOA/COCO_train2014_000000100975_beigetable,Project team (self-reported),26,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+621,VG/2319688_greenchair,Project team (self-reported),26,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+622,COCOA/COCO_train2014_000000020692_plate,Project team (self-reported),26,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+623,VG/2316905_laptop,Project team (self-reported),26,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+624,VG/2320100_blackdesk,Project team (self-reported),26,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+625,COCOA/COCO_train2014_000000004719_greentablecloth,Project team (self-reported),27,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Identity or context,6,0,0
+626,COCOA/COCO_train2014_000000189767_refrigerator,Project team (self-reported),27,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+627,free_images/horse-1006570_640_horse,Project team (self-reported),27,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+628,COCOA/COCO_train2014_000000183151_BigBen,Project team (self-reported),27,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+629,VG/2319185_phone,Project team (self-reported),27,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+630,VG/2316390_whitedoor,Project team (self-reported),27,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+631,VG/2320373_bluebowl,Project team (self-reported),27,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+632,COCOA/COCO_train2014_000000060172_plate,Project team (self-reported),27,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Identity or context,6,0,0
+633,VG/2351968_handbag,Project team (self-reported),27,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+634,VG/2315630_cat,Project team (self-reported),27,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+635,VG/713129_desk,Project team (self-reported),27,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+636,VG/1159721_microwave,Project team (self-reported),27,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Fewer artifacts or duplicates,0,0,6
+637,VG/2318276_bus,Project team (self-reported),27,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+638,laion/000012067_car,Project team (self-reported),27,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+639,COCOA/COCO_train2014_000000495039_cat,Project team (self-reported),27,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+640,VG/2321303_bed,Project team (self-reported),27,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+641,VG/2316552_horse,Project team (self-reported),27,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+642,VG/2318344_scissors,Project team (self-reported),27,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+643,VG/2319924_keyboard,Project team (self-reported),27,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+644,VG/2316330_cat,Project team (self-reported),27,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+645,VG/2319932_laptop,Project team (self-reported),27,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Fewer artifacts or duplicates,0,6,0
+646,VG/2316524_motorbike,Project team (self-reported),27,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+647,laion/000003457_woodentable,Project team (self-reported),27,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+648,VG/2321554_phone,Project team (self-reported),27,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+649,VG/2321754_laptop,Project team (self-reported),28,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+650,VG/2353557_stopsign,Project team (self-reported),28,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+651,COCOA/COCO_train2014_000000306569_paperbowl,Project team (self-reported),28,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+652,VG/2352388_hairdryer,Project team (self-reported),28,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+653,COCOA/COCO_train2014_000000119294_train,Project team (self-reported),28,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+654,VG/713029_laptop,Project team (self-reported),28,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+655,VG/713680_dog,Project team (self-reported),28,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Surface continuity,0,6,0
+656,COCOA/COCO_train2014_000000422026_metalbasin,Project team (self-reported),28,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+657,VG/713358_bluebus,Project team (self-reported),28,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Surface continuity,0,6,0
+658,VG/2351894_pizza,Project team (self-reported),28,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+659,VG/2320527_cat,Project team (self-reported),28,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+660,COCOA/COCO_train2014_000000428534_rockingchair,Project team (self-reported),28,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+661,VG/713397_whitedesk,Project team (self-reported),28,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+662,free_images/pexels-pincalo-15030608_monkey,Project team (self-reported),28,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+663,free_images/clay-banks-QB5IPPxIOyY-unsplash_bed,Project team (self-reported),28,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+664,VG/2315710_surfingboard,Project team (self-reported),28,Shape-Aware,PD-MC,Surface-PMC,BC,PD-MC + Surface-PMC,Visually close,3,3,0
+665,VG/2350946_window,Project team (self-reported),28,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+666,COCOA/COCO_test2014_000000169618_bus,Project team (self-reported),28,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+667,VG/2351280_snowboard,Project team (self-reported),28,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+668,VG/2350374_refrigerator,Project team (self-reported),28,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+669,COCOA/COCO_train2014_000000163645_rollingdoor,Project team (self-reported),28,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Fewer artifacts or duplicates,0,6,0
+670,free_images/breakfast-1242529_640_bread,Project team (self-reported),28,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+671,free_images/grey-heron-8030000_640_greyheron,Project team (self-reported),28,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+672,laion/000013564_cup,Project team (self-reported),28,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+673,laion/000013832_bed,Project team (self-reported),29,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+674,COCOA/COCO_train2014_000000474699_plate,Project team (self-reported),29,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+675,COCOA/COCO_train2014_000000041097_bakingtray,Project team (self-reported),29,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+676,COCOA/COCO_val2014_000000141508_bluesuitcase,Project team (self-reported),29,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+677,VG/1159931_bus,Project team (self-reported),29,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+678,free_images/car-7569896_640_wall,Project team (self-reported),29,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+679,COCOA/COCO_train2014_000000267560_sofa,Project team (self-reported),29,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+680,laion/000012942_rolls,Project team (self-reported),29,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+681,laion/000006316_bookshelf,Project team (self-reported),29,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+682,VG/2316219_car,Project team (self-reported),29,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+683,COCOA/COCO_train2014_000000442554_keyboard,Project team (self-reported),29,Shape-Aware,PD-MC,Surface-PMC,?,Cannot judge,Unclear evidence,0,0,0
+684,free_images/pexels-sergio-montoya-gianello-1793150310-28455224_bluehat,Project team (self-reported),29,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Surface continuity,0,6,0
+685,VG/2319253_whiteplate,Project team (self-reported),29,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+686,VG/2351123_motorcycle,Project team (self-reported),29,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+687,laion/000002555_fryingpan,Project team (self-reported),29,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+688,laion/000014573_tiger,Project team (self-reported),29,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+689,free_images/living-room-9061302_640_sofa,Project team (self-reported),29,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+690,VG/2351962_umbrella,Project team (self-reported),29,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+691,laion/000014021_coffeecup,Project team (self-reported),29,PD-MC,Shape-Aware,Surface-PMC,ABC,PD-MC + Shape-Aware + Surface-PMC,Visually close,2,2,2
+692,free_images/cat-8031938_640_cat,Project team (self-reported),29,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+693,COCOA/COCO_train2014_000000024702_yellowplate,Project team (self-reported),29,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Identity or context,6,0,0
+694,VG/2317303_nightstand,Project team (self-reported),29,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+695,laion/000016521_sofa,Project team (self-reported),29,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+696,laion/000001914_blacktoolbox,Project team (self-reported),29,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+697,VG/2317293_pillow,Project team (self-reported),30,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+698,VG/2350963_motorcycle,Project team (self-reported),30,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+699,VG/1592412_boat,Project team (self-reported),30,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+700,COCOA/COCO_train2014_000000018385_bear,Project team (self-reported),30,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Surface continuity,6,0,0
+701,COCOA/COCO_train2014_000000084214_keyboard,Project team (self-reported),30,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+702,laion/000005309_hat,Project team (self-reported),30,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Fewer artifacts or duplicates,0,6,0
+703,VG/107970_bicycle,Project team (self-reported),30,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+704,COCOA/COCO_train2014_000000417036_train,Project team (self-reported),30,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+705,COCOA/COCO_train2014_000000062591_whitebowl,Project team (self-reported),30,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+706,VG/2319695_bus,Project team (self-reported),30,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+707,VG/2322272_teddybear,Project team (self-reported),30,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+708,VG/2353017_microwave,Project team (self-reported),30,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+709,free_images/pexels-thefullonmonet-27981151_cello,Project team (self-reported),30,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+710,VG/2353470_banana,Project team (self-reported),30,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+711,VG/2317503_bus,Project team (self-reported),30,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+712,COCOA/COCO_train2014_000000348843_displayscreen,Project team (self-reported),30,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+713,COCOA/COCO_train2014_000000387900_papertray,Project team (self-reported),30,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+714,VG/2321593_plate,Project team (self-reported),30,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+715,VG/2351613_phone,Project team (self-reported),30,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+716,laion/000011783_shirt,Project team (self-reported),30,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+717,VG/2350324_pizza,Project team (self-reported),30,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+718,free_images/pexels-passengerslover-27412350_sofa,Project team (self-reported),30,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+719,VG/2319967_cat,Project team (self-reported),30,Surface-PMC,PD-MC,Shape-Aware,ABC,Surface-PMC + PD-MC + Shape-Aware,Comparably poor,2,2,2
+720,COCOA/COCO_train2014_000000021751_whiteelectricvehicle,Project team (self-reported),30,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+721,VG/2316448_plate,Project team (self-reported),31,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Identity or context,0,6,0
+722,COCOA/COCO_test2014_000000137840_electronicguitar,Project team (self-reported),31,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+723,free_images/zoo-8378189_640_parrot,Project team (self-reported),31,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+724,VG/2317494_toybear,Project team (self-reported),31,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Identity or context,6,0,0
+725,VG/2315487_bear,Project team (self-reported),31,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+726,free_images/winter-7506621_640_cup,Project team (self-reported),31,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+727,VG/2352909_bicycle,Project team (self-reported),31,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+728,COCOA/COCO_test2014_000000345332_cat,Project team (self-reported),31,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+729,COCOA/COCO_test2014_000000022507_knife,Project team (self-reported),31,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+730,VG/2322102_cat,Project team (self-reported),31,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+731,VG/2318452_whiteplate,Project team (self-reported),31,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+732,COCOA/COCO_test2014_000000289265_elephant,Project team (self-reported),31,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+733,VG/2352914_elephant,Project team (self-reported),31,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+734,VG/2321647_umbrella,Project team (self-reported),31,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+735,VG/2320855_laptop,Project team (self-reported),31,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+736,VG/285637_refrigerator,Project team (self-reported),31,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+737,free_images/lioness-7560708_640_line,Project team (self-reported),31,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Fewer artifacts or duplicates,0,0,6
+738,COCOA/COCO_train2014_000000018072_mousepad,Project team (self-reported),31,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Surface continuity,6,0,0
+739,VG/2315882_truck,Project team (self-reported),31,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Identity or context,6,0,0
+740,VG/2317687_bluetruck,Project team (self-reported),31,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+741,VG/1159385_browntable,Project team (self-reported),31,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+742,VG/2317701_boat,Project team (self-reported),31,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+743,VG/2351135_refrigerator,Project team (self-reported),31,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+744,VG/2351594_airplane,Project team (self-reported),31,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+745,VG/2353963_airplane,Project team (self-reported),32,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+746,VG/2317942_chair,Project team (self-reported),32,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+747,COCOA/COCO_train2014_000000236596_keyboard,Project team (self-reported),32,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+748,laion/000017995_house,Project team (self-reported),32,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+749,COCOA/COCO_train2014_000000370235_Capitolbuilding,Project team (self-reported),32,Surface-PMC,Shape-Aware,PD-MC,ABC,Surface-PMC + Shape-Aware + PD-MC,Visually close,2,2,2
+750,VG/2316618_whitenapkin,Project team (self-reported),32,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+751,laion/000018182_bed,Project team (self-reported),32,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Identity or context,0,6,0
+752,COCOA/COCO_val2014_000000185941_phonebooth,Project team (self-reported),32,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+753,COCOA/COCO_train2014_000000411083_plate,Project team (self-reported),32,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+754,VG/2350521_umbrella,Project team (self-reported),32,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+755,VG/2353230_fork,Project team (self-reported),32,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+756,COCOA/COCO_test2014_000000024836_truck,Project team (self-reported),32,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+757,VG/1593145_sofa,Project team (self-reported),32,Shape-Aware,PD-MC,Surface-PMC,?,Cannot judge,Unclear evidence,0,0,0
+758,VG/2322557_sofa,Project team (self-reported),32,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+759,VG/1990_browntable,Project team (self-reported),32,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+760,VG/713433_keyboard,Project team (self-reported),32,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+761,COCOA/COCO_train2014_000000203778_cat,Project team (self-reported),32,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+762,COCOA/COCO_test2014_000000173234_laptop,Project team (self-reported),32,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+763,VG/2317457_dog,Project team (self-reported),32,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+764,COCOA/COCO_train2014_000000411717_plate,Project team (self-reported),32,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+765,free_images/reader-8211917_640_book,Project team (self-reported),32,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+766,VG/2322764_motorbike,Project team (self-reported),32,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+767,laion/000011330_bag,Project team (self-reported),32,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+768,COCOA/COCO_train2014_000000109106_cat,Project team (self-reported),32,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+769,COCOA/COCO_val2014_000000000042_dog,Project team (self-reported),33,Surface-PMC,Shape-Aware,PD-MC,ABC,Surface-PMC + Shape-Aware + PD-MC,Visually close,2,2,2
+770,VG/2320324_brownhorse,Project team (self-reported),33,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+771,VG/1159295_bus,Project team (self-reported),33,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+772,VG/2316349_dog,Project team (self-reported),33,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Fewer artifacts or duplicates,0,0,6
+773,VG/713389_redplate,Project team (self-reported),33,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+774,COCOA/COCO_val2014_000000238292_bird,Project team (self-reported),33,Surface-PMC,PD-MC,Shape-Aware,AB,Surface-PMC + PD-MC,Visually close,3,3,0
+775,VG/150294_taxi,Project team (self-reported),33,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+776,VG/2315691_bus,Project team (self-reported),33,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+777,VG/1159924_umbrella,Project team (self-reported),33,PD-MC,Surface-PMC,Shape-Aware,BC,Surface-PMC + Shape-Aware,Visually close,0,3,3
+778,VG/1592179_motorbike,Project team (self-reported),33,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+779,COCOA/COCO_train2014_000000020903_whitecabinet,Project team (self-reported),33,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+780,VG/2318528_surfingboard,Project team (self-reported),33,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+781,VG/2354014_bus,Project team (self-reported),33,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+782,VG/2317253_bed,Project team (self-reported),33,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+783,COCOA/COCO_train2014_000000506296_cat,Project team (self-reported),33,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+784,COCOA/COCO_train2014_000000435042_cat,Project team (self-reported),33,Surface-PMC,PD-MC,Shape-Aware,ABC,Surface-PMC + PD-MC + Shape-Aware,Comparably poor,2,2,2
+785,VG/2317361_curtain,Project team (self-reported),33,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+786,VG/1592593_pizzatray,Project team (self-reported),33,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+787,VG/2316399_refrigerator,Project team (self-reported),33,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+788,VG/2352236_horse,Project team (self-reported),33,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+789,COCOA/COCO_train2014_000000064659_greenpottedplant,Project team (self-reported),33,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+790,VG/2321865_surfingboard,Project team (self-reported),33,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Surface continuity,0,0,6
+791,VG/2322010_whiteplate,Project team (self-reported),33,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+792,VG/2317878_brownchoppingboard,Project team (self-reported),33,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+793,COCOA/COCO_train2014_000000324000_laptop,Project team (self-reported),34,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+794,COCOA/COCO_train2014_000000070251_whitecabinet,Project team (self-reported),34,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+795,VG/2316266_whiteplate,Project team (self-reported),34,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+796,VG/1592428_teddybear,Project team (self-reported),34,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Fewer artifacts or duplicates,6,0,0
+797,VG/1159293_table,Project team (self-reported),34,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+798,VG/2350188_clock,Project team (self-reported),34,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+799,VG/2315885_surfingboard,Project team (self-reported),34,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+800,VG/1159893_sofa,Project team (self-reported),34,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+801,COCOA/COCO_val2014_000000207060_toothbrush,Project team (self-reported),34,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+802,VG/285955_bathtub,Project team (self-reported),34,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+803,COCOA/COCO_val2014_000000327590_redplate,Project team (self-reported),34,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Identity or context,0,0,6
+804,VG/2317194_plane,Project team (self-reported),34,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+805,COCOA/COCO_train2014_000000536934_cat,Project team (self-reported),34,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+806,VG/2316506_yellowplate,Project team (self-reported),34,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+807,VG/1159526_refrigerator,Project team (self-reported),34,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+808,VG/2350498_elephant,Project team (self-reported),34,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+809,COCOA/COCO_train2014_000000023444_microwave,Project team (self-reported),34,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+810,COCOA/COCO_train2014_000000137514_microwave,Project team (self-reported),34,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+811,COCOA/COCO_train2014_000000449844_plate,Project team (self-reported),34,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+812,VG/2351427_bicycle,Project team (self-reported),34,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+813,VG/285735_laptop,Project team (self-reported),34,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+814,free_images/jose-figueroa-kwV8FbXF7Bo-unsplash_bus,Project team (self-reported),34,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+815,VG/2318654_teddybear,Project team (self-reported),34,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+816,VG/1592847_whitevan,Project team (self-reported),34,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+817,COCOA/COCO_val2014_000000195542_mousepad,Project team (self-reported),35,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Identity or context,0,0,6
+818,VG/2320804_skateboard,Project team (self-reported),35,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+819,VG/2351377_stopsign,Project team (self-reported),35,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+820,VG/1592155_greenvan,Project team (self-reported),35,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+821,VG/2322673_horse,Project team (self-reported),35,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+822,VG/1159611_sofa,Project team (self-reported),35,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+823,COCOA/COCO_train2014_000000018155_sofa,Project team (self-reported),35,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Surface continuity,6,0,0
+824,free_images/australia-8934578_640_building,Project team (self-reported),35,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+825,VG/497915_watermelon,Project team (self-reported),35,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+826,VG/2319737_donut,Project team (self-reported),35,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+827,VG/2350541_airplane,Project team (self-reported),35,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+828,VG/2319355_laptop,Project team (self-reported),35,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+829,VG/2317450_surfingboard,Project team (self-reported),35,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+830,VG/2315853_skateboard,Project team (self-reported),35,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+831,VG/1159855_redcurtain,Project team (self-reported),35,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+832,laion/000004612_car,Project team (self-reported),35,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+833,VG/2350836_elephant,Project team (self-reported),35,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+834,COCOA/COCO_train2014_000000018265_redflag,Project team (self-reported),35,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Identity or context,0,0,6
+835,COCOA/COCO_train2014_000000042540_cup,Project team (self-reported),35,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+836,COCOA/COCO_train2014_000000018316_diningtable,Project team (self-reported),35,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+837,VG/285856_whiteplate,Project team (self-reported),35,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+838,VG/2351931_refrigerator,Project team (self-reported),35,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+839,free_images/samsung-memory-l_p4pay8CTM-unsplash_glassofcoffee,Project team (self-reported),35,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+840,VG/2320741_blackcar,Project team (self-reported),35,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Identity or context,6,0,0
+841,VG/2316404_taxi,Project team (self-reported),36,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+842,COCOA/COCO_val2014_000000185941_redcoach,Project team (self-reported),36,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+843,COCOA/COCO_val2014_000000093686_plate,Project team (self-reported),36,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+844,free_images/horses-8026521_640_whitehorse,Project team (self-reported),36,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+845,VG/1593213_horse,Project team (self-reported),36,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+846,free_images/woman-2564660_640_backpack,Project team (self-reported),36,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Identity or context,0,0,6
+847,COCOA/COCO_val2014_000000281533_displayscreen,Project team (self-reported),36,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+848,COCOA/COCO_val2014_000000077681_whiteplate,Project team (self-reported),36,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Surface continuity,0,6,0
+849,VG/2352487_motorcycle,Project team (self-reported),36,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+850,free_images/desktop-computer-with-open-sketchbooks_desktop,Project team (self-reported),36,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+851,VG/2318723_laptop,Project team (self-reported),36,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+852,COCOA/COCO_train2014_000000102718_bathtub,Project team (self-reported),36,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+853,VG/2316051_spoon,Project team (self-reported),36,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+854,VG/2315757_motorbike,Project team (self-reported),36,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+855,COCOA/COCO_train2014_000000099580_whitesofa,Project team (self-reported),36,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+856,free_images/soap-8429699_640_pot,Project team (self-reported),36,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+857,VG/712996_piano,Project team (self-reported),36,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Fewer artifacts or duplicates,6,0,0
+858,VG/2316881_plane,Project team (self-reported),36,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+859,VG/2352101_teddybeartoy,Project team (self-reported),36,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+860,VG/2317430_tenniscourt,Project team (self-reported),36,Shape-Aware,PD-MC,Surface-PMC,?,Cannot judge,Unclear evidence,0,0,0
+861,COCOA/COCO_val2014_000000162257_glider,Project team (self-reported),36,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+862,VG/2321909_umbrella,Project team (self-reported),36,Surface-PMC,PD-MC,Shape-Aware,ABC,Surface-PMC + PD-MC + Shape-Aware,Visually close,2,2,2
+863,VG/2321781_bed,Project team (self-reported),36,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+864,VG/1160167_greenvan,Project team (self-reported),36,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+865,free_images/credit-card-machine-4577769_640_POSmachine,Project team (self-reported),37,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+866,VG/1592349_cat,Project team (self-reported),37,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+867,VG/2350513_yellowcar,Project team (self-reported),37,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+868,VG/285634_bathtub,Project team (self-reported),37,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+869,VG/2350519_largescissors,Project team (self-reported),37,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+870,COCOA/COCO_train2014_000000117418_cat,Project team (self-reported),37,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+871,free_images/snow-leopard-8096293_640_leopard,Project team (self-reported),37,Surface-PMC,PD-MC,Shape-Aware,BC,PD-MC + Shape-Aware,Visually close,3,0,3
+872,COCOA/COCO_test2014_000000102399_keyboard,Project team (self-reported),37,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+873,COCOA/COCO_test2014_000000050347_skateboard,Project team (self-reported),37,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+874,COCOA/COCO_train2014_000000050592_washbasin,Project team (self-reported),37,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+875,VG/2351078_hamburger,Project team (self-reported),37,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Identity or context,0,0,6
+876,VG/713613_whitehouse,Project team (self-reported),37,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Fewer artifacts or duplicates,0,0,6
+877,VG/1159411_plane,Project team (self-reported),37,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+878,laion/000013059_laptop,Project team (self-reported),37,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+879,VG/2320723_laptop,Project team (self-reported),37,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+880,COCOA/COCO_val2014_000000377910_whiteplate,Project team (self-reported),37,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+881,VG/2321522_bench,Project team (self-reported),37,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+882,COCOA/COCO_train2014_000000030585_redtruck,Project team (self-reported),37,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+883,VG/2315843_coffeetable,Project team (self-reported),37,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+884,COCOA/COCO_val2014_000000581010_browncup,Project team (self-reported),37,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+885,VG/2353535_firehydrant,Project team (self-reported),37,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+886,COCOA/COCO_train2014_000000021097_blacktray,Project team (self-reported),37,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+887,COCOA/COCO_train2014_000000086750_metalbakingtray,Project team (self-reported),37,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+888,VG/2317046_whitechair,Project team (self-reported),37,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+889,COCOA/COCO_train2014_000000050592_door,Project team (self-reported),38,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+890,COCOA/COCO_val2014_000000526804_whiteplate,Project team (self-reported),38,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+891,VG/2351142_horse,Project team (self-reported),38,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+892,free_images/african-american-7481724_640_horse,Project team (self-reported),38,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+893,COCOA/COCO_train2014_000000392546_television,Project team (self-reported),38,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+894,VG/2320716_zebra,Project team (self-reported),38,PD-MC,Surface-PMC,Shape-Aware,ABC,PD-MC + Surface-PMC + Shape-Aware,Comparably poor,2,2,2
+895,VG/2350083_umbrella,Project team (self-reported),38,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+896,COCOA/COCO_train2014_000000439809_horse,Project team (self-reported),38,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+897,VG/1591881_whitebus,Project team (self-reported),38,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+898,free_images/plant-4243898_640_table,Project team (self-reported),38,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+899,COCOA/COCO_train2014_000000523536_displayscreen,Project team (self-reported),38,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Fewer artifacts or duplicates,0,6,0
+900,COCOA/COCO_train2014_000000484583_bathtub,Project team (self-reported),38,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+901,COCOA/COCO_train2014_000000516768_suitcase,Project team (self-reported),38,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+902,COCOA/COCO_train2014_000000108819_train,Project team (self-reported),38,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+903,VG/2353929_bathtub,Project team (self-reported),38,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+904,COCOA/COCO_train2014_000000145292_bench,Project team (self-reported),38,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+905,COCOA/COCO_train2014_000000039716_rabbitdoll,Project team (self-reported),38,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+906,COCOA/COCO_train2014_000000425550_plate,Project team (self-reported),38,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+907,VG/2353075_truck,Project team (self-reported),38,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+908,VG/2352009_bicycle,Project team (self-reported),38,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+909,COCOA/COCO_test2014_000000231201_laptop,Project team (self-reported),38,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+910,VG/2316154_brownsofa,Project team (self-reported),38,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+911,VG/2318592_knife,Project team (self-reported),38,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+912,COCOA/COCO_train2014_000000231572_airplane,Project team (self-reported),38,Shape-Aware,Surface-PMC,PD-MC,ABC,Shape-Aware + Surface-PMC + PD-MC,Visually close,2,2,2
+913,COCOA/COCO_train2014_000000024238_whiteplate,Project team (self-reported),39,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+914,VG/2322260_meat,Project team (self-reported),39,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+915,COCOA/COCO_val2014_000000489793_keyboard,Project team (self-reported),39,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+916,VG/2316451_keyboard,Project team (self-reported),39,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+917,laion/000011854_giftbox,Project team (self-reported),39,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+918,COCOA/COCO_train2014_000000027270_plate,Project team (self-reported),39,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Identity or context,0,0,6
+919,VG/2315932_banana,Project team (self-reported),39,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+920,VG/2315737_motorbike,Project team (self-reported),39,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+921,COCOA/COCO_train2014_000000020707_woodenbookshelf,Project team (self-reported),39,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+922,free_images/pexels-tobiandchris-28005837_bicycle,Project team (self-reported),39,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+923,COCOA/COCO_val2014_000000013985_blacktable,Project team (self-reported),39,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+924,VG/2318422_bus,Project team (self-reported),39,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+925,laion/000009650_cat,Project team (self-reported),39,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+926,VG/713573_laptop,Project team (self-reported),39,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Fewer artifacts or duplicates,0,0,6
+927,VG/1160125_bus,Project team (self-reported),39,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+928,COCOA/COCO_train2014_000000193254_plate,Project team (self-reported),39,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+929,VG/2319856_bus,Project team (self-reported),39,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+930,VG/2315373_camera,Project team (self-reported),39,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+931,VG/2320397_whiteplate,Project team (self-reported),39,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+932,COCOA/COCO_train2014_000000018276_plate,Project team (self-reported),39,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Identity or context,0,0,6
+933,COCOA/COCO_train2014_000000021097_blackfork,Project team (self-reported),39,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+934,COCOA/COCO_test2014_000000172707_bed,Project team (self-reported),39,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+935,COCOA/COCO_val2014_000000297425_cake,Project team (self-reported),39,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Identity or context,0,0,6
+936,VG/2321825_giraffe,Project team (self-reported),39,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+937,free_images/pexels-caleb-falkenhagen-216813613-27067814_leopard,Project team (self-reported),40,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+938,COCOA/COCO_train2014_000000559403_bathtub,Project team (self-reported),40,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+939,VG/2322009_curtain,Project team (self-reported),40,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+940,VG/1591968_bus,Project team (self-reported),40,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+941,VG/2320542_bench,Project team (self-reported),40,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+942,VG/1592890_elephant,Project team (self-reported),40,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+943,COCOA/COCO_train2014_000000018555_bench,Project team (self-reported),40,Shape-Aware,PD-MC,Surface-PMC,ABC,Shape-Aware + PD-MC + Surface-PMC,Visually close,2,2,2
+944,VG/2315974_pinkteddybear,Project team (self-reported),40,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+945,COCOA/COCO_train2014_000000580932_cat,Project team (self-reported),40,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Fewer artifacts or duplicates,0,0,6
+946,VG/2321114_can,Project team (self-reported),40,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+947,COCOA/COCO_train2014_000000020857_egg,Project team (self-reported),40,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+948,VG/713646_bed,Project team (self-reported),40,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+949,VG/2318342_browntray,Project team (self-reported),40,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+950,free_images/pexels-rahimegul-26926769_choppingboard,Project team (self-reported),40,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+951,COCOA/COCO_train2014_000000230044_laptop,Project team (self-reported),40,Shape-Aware,PD-MC,Surface-PMC,ABC,Shape-Aware + PD-MC + Surface-PMC,Visually close,2,2,2
+952,COCOA/COCO_val2014_000000334391_firehydrant,Project team (self-reported),40,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+953,VG/2321918_surfingboard,Project team (self-reported),40,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Identity or context,6,0,0
+954,COCOA/COCO_train2014_000000248755_cat,Project team (self-reported),40,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+955,COCOA/COCO_test2014_000000142920_greensurfboard,Project team (self-reported),40,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+956,COCOA/COCO_train2014_000000527863_plate,Project team (self-reported),40,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Identity or context,6,0,0
+957,VG/2321729_surfingboard,Project team (self-reported),40,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+958,COCOA/COCO_train2014_000000537022_pool,Project team (self-reported),40,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+959,laion/000013792_motorcycle,Project team (self-reported),40,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+960,VG/2319448_banana,Project team (self-reported),40,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+961,VG/2350405_coffeecup,Project team (self-reported),41,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+962,VG/2352457_mouse,Project team (self-reported),41,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+963,VG/2321794_fork,Project team (self-reported),41,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+964,VG/2352953_bicycle,Project team (self-reported),41,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+965,VG/2316445_chair,Project team (self-reported),41,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+966,COCOA/COCO_val2014_000000065888_tray,Project team (self-reported),41,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+967,COCOA/COCO_test2014_000000068197_plate,Project team (self-reported),41,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+968,COCOA/COCO_train2014_000000439946_bench,Project team (self-reported),41,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+969,VG/713796_desk,Project team (self-reported),41,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+970,laion/000013329_redhat,Project team (self-reported),41,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+971,VG/61562_book,Project team (self-reported),41,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+972,VG/2352148_bench,Project team (self-reported),41,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+973,VG/2321862_refrigerator,Project team (self-reported),41,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+974,VG/2317786_pinkflyingplate,Project team (self-reported),41,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+975,COCOA/COCO_train2014_000000409367_laptop,Project team (self-reported),41,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+976,COCOA/COCO_train2014_000000097712_tricycle,Project team (self-reported),41,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Identity or context,6,0,0
+977,VG/2321178_browndesk,Project team (self-reported),41,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+978,free_images/pexels-efe-ersoy-393937500-20157647_tram,Project team (self-reported),41,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+979,VG/2351026_toilet,Project team (self-reported),41,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+980,VG/2320407_surfingboard,Project team (self-reported),41,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+981,VG/285863_whitecar,Project team (self-reported),41,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+982,COCOA/COCO_val2014_000000058797_toilet,Project team (self-reported),41,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+983,COCOA/COCO_val2014_000000580255_yellowdog,Project team (self-reported),41,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Surface continuity,0,0,6
+984,free_images/bee-7957348_640_bee,Project team (self-reported),41,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+985,COCOA/COCO_train2014_000000516346_sofa,Project team (self-reported),42,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+986,COCOA/COCO_train2014_000000336385_bakingtray,Project team (self-reported),42,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+987,COCOA/COCO_val2014_000000080357_plate,Project team (self-reported),42,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+988,COCOA/COCO_val2014_000000391539_refrigerator,Project team (self-reported),42,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+989,VG/2321183_blueumbrella,Project team (self-reported),42,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+990,COCOA/COCO_train2014_000000116675_jeep,Project team (self-reported),42,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+991,VG/2315615_whiteplate,Project team (self-reported),42,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+992,laion/000006554_bowl,Project team (self-reported),42,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+993,laion/000014993_sofa,Project team (self-reported),42,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+994,VG/1593020_ambulance,Project team (self-reported),42,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+995,VG/1159597_horse,Project team (self-reported),42,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Identity or context,0,0,6
+996,VG/2351104_cat,Project team (self-reported),42,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+997,free_images/orange-juice-569064_640_orangejuice,Project team (self-reported),42,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+998,COCOA/COCO_val2014_000000054092_blacktray,Project team (self-reported),42,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Identity or context,0,6,0
+999,free_images/sea-urchin-8263832_640_seaurchin,Project team (self-reported),42,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+1000,VG/2351194_surfboard,Project team (self-reported),42,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1001,COCOA/COCO_train2014_000000453417_whitecabinet,Project team (self-reported),42,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1002,COCOA/COCO_train2014_000000388214_stove,Project team (self-reported),42,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1003,VG/2320805_bird,Project team (self-reported),42,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+1004,VG/1159691_refrigerator,Project team (self-reported),42,PD-MC,Shape-Aware,Surface-PMC,ABC,PD-MC + Shape-Aware + Surface-PMC,Comparably poor,2,2,2
+1005,free_images/carlos-lugo-PfIzX6BwnZs-unsplash_icecreamcone,Project team (self-reported),42,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1006,VG/1591880_blacksofa,Project team (self-reported),42,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Fewer artifacts or duplicates,0,6,0
+1007,VG/2320237_bench,Project team (self-reported),42,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1008,COCOA/COCO_train2014_000000485560_dog,Project team (self-reported),42,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1009,COCOA/COCO_train2014_000000116677_cat,Project team (self-reported),43,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1010,VG/2352863_train,Project team (self-reported),43,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1011,VG/2350257_bus,Project team (self-reported),43,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1012,COCOA/COCO_val2014_000000543525_refrigerator,Project team (self-reported),43,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1013,VG/2317621_shelf,Project team (self-reported),43,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+1014,COCOA/COCO_val2014_000000453369_cat,Project team (self-reported),43,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Fewer artifacts or duplicates,0,6,0
+1015,free_images/pexels-jassi-27077995_monkey,Project team (self-reported),43,Shape-Aware,Surface-PMC,PD-MC,ABC,Shape-Aware + Surface-PMC + PD-MC,Visually close,2,2,2
+1016,laion/000005085_gamepad,Project team (self-reported),43,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1017,VG/2316618_whiteplate,Project team (self-reported),43,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1018,VG/2317771_laptop,Project team (self-reported),43,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1019,VG/713868_whitebus,Project team (self-reported),43,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1020,COCOA/COCO_train2014_000000570503_motorcycle,Project team (self-reported),43,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1021,VG/2321904_motorbike,Project team (self-reported),43,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1022,COCOA/COCO_val2014_000000050521_bathtub,Project team (self-reported),43,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1023,free_images/violin-8405558_640_violin,Project team (self-reported),43,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1024,free_images/malaysian-tiger-8363779_640_tiger,Project team (self-reported),43,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1025,VG/2317880_policemotorcycle,Project team (self-reported),43,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1026,VG/2317491_bench,Project team (self-reported),43,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1027,COCOA/COCO_train2014_000000274684_rhinostatue,Project team (self-reported),43,Shape-Aware,Surface-PMC,PD-MC,ABC,Shape-Aware + Surface-PMC + PD-MC,Visually close,2,2,2
+1028,COCOA/COCO_train2014_000000366713_desklamp,Project team (self-reported),43,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1029,COCOA/COCO_val2014_000000335774_whiteplate,Project team (self-reported),43,Shape-Aware,Surface-PMC,PD-MC,BC,Surface-PMC + PD-MC,Visually close,3,3,0
+1030,VG/1591877_whitetruck,Project team (self-reported),43,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+1031,VG/2316469_bicycle,Project team (self-reported),43,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+1032,VG/2320763_sofa,Project team (self-reported),43,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+1033,VG/2320256_plate,Project team (self-reported),44,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1034,COCOA/COCO_train2014_000000045306_littleelephant,Project team (self-reported),44,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Identity or context,0,0,6
+1035,VG/1159344_cat,Project team (self-reported),44,PD-MC,Surface-PMC,Shape-Aware,AC,PD-MC + Shape-Aware,Visually close,3,0,3
+1036,COCOA/COCO_test2014_000000154092_umbrella,Project team (self-reported),44,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+1037,VG/1591990_greenbus,Project team (self-reported),44,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1038,VG/713257_desk,Project team (self-reported),44,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1039,VG/2316036_bench,Project team (self-reported),44,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1040,VG/2317400_horse,Project team (self-reported),44,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1041,COCOA/COCO_val2014_000000532531_plate,Project team (self-reported),44,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+1042,COCOA/COCO_train2014_000000377218_surfboard,Project team (self-reported),44,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1043,VG/2316630_laptop,Project team (self-reported),44,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1044,COCOA/COCO_train2014_000000562999_bathtub,Project team (self-reported),44,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1045,VG/2315673_chair,Project team (self-reported),44,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1046,free_images/woman-7381889_640_scooter,Project team (self-reported),44,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1047,COCOA/COCO_train2014_000000037566_cushion,Project team (self-reported),44,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+1048,VG/1160113_carpet,Project team (self-reported),44,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1049,VG/1592815_refrigerator,Project team (self-reported),44,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1050,VG/713500_refrigerator,Project team (self-reported),44,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Fewer artifacts or duplicates,6,0,0
+1051,COCOA/COCO_val2014_000000212342_bench,Project team (self-reported),44,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+1052,VG/2352180_elephant,Project team (self-reported),44,Surface-PMC,Shape-Aware,PD-MC,ABC,Surface-PMC + Shape-Aware + PD-MC,Comparably poor,2,2,2
+1053,VG/2316744_microwave,Project team (self-reported),44,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1054,VG/2320318_horse,Project team (self-reported),44,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+1055,VG/1591891_elephant,Project team (self-reported),44,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1056,laion/000012966_guitar,Project team (self-reported),44,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1057,VG/2317861_newspaper,Project team (self-reported),45,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+1058,VG/2318217_surfingboard,Project team (self-reported),45,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1059,laion/000019743_soundbox,Project team (self-reported),45,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Surface continuity,0,6,0
+1060,VG/2350463_cat,Project team (self-reported),45,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+1061,COCOA/COCO_train2014_000000555653_surfboard,Project team (self-reported),45,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1062,VG/2321259_horse,Project team (self-reported),45,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1063,COCOA/COCO_val2014_000000155591_keyboard,Project team (self-reported),45,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1064,COCOA/COCO_train2014_000000411750_plate,Project team (self-reported),45,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+1065,VG/2319334_bus,Project team (self-reported),45,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1066,VG/2321432_suitcase,Project team (self-reported),45,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1067,laion/000008955_gorilla,Project team (self-reported),45,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Surface continuity,0,6,0
+1068,free_images/school-8391795_640_pencil,Project team (self-reported),45,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+1069,COCOA/COCO_train2014_000000155108_Christmastree,Project team (self-reported),45,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1070,free_images/economic-1050731_640_calculator,Project team (self-reported),45,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1071,VG/2353827_motorcycle,Project team (self-reported),45,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1072,COCOA/COCO_train2014_000000387318_woodentray,Project team (self-reported),45,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1073,COCOA/COCO_val2014_000000053503_plate,Project team (self-reported),45,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+1074,laion/000012279_car,Project team (self-reported),45,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1075,VG/2315382_brownhorse,Project team (self-reported),45,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1076,VG/2320016_surfingboard,Project team (self-reported),45,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1077,COCOA/COCO_test2014_000000179246_bus,Project team (self-reported),45,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1078,VG/2317093_dog,Project team (self-reported),45,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1079,COCOA/COCO_train2014_000000236028_dog,Project team (self-reported),45,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1080,VG/2315662_woodentray,Project team (self-reported),45,Shape-Aware,PD-MC,Surface-PMC,AB,Shape-Aware + PD-MC,Visually close,3,0,3
+1081,free_images/pexels-olga-helmel-1619670895-27548513_magazine,Project team (self-reported),46,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Fewer artifacts or duplicates,6,0,0
+1082,VG/2351233_grandpiano,Project team (self-reported),46,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+1083,VG/2352731_cat,Project team (self-reported),46,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+1084,VG/713414_browndesk,Project team (self-reported),46,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1085,VG/2350416_bird,Project team (self-reported),46,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1086,COCOA/COCO_train2014_000000297091_chair,Project team (self-reported),46,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+1087,VG/2354044_baseballbat,Project team (self-reported),46,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1088,VG/2352573_surfboard,Project team (self-reported),46,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+1089,COCOA/COCO_train2014_000000064111_toilet,Project team (self-reported),46,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1090,COCOA/COCO_train2014_000000024154_television,Project team (self-reported),46,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1091,COCOA/COCO_val2014_000000384822_metaltray,Project team (self-reported),46,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1092,COCOA/COCO_train2014_000000410805_bakingtray,Project team (self-reported),46,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1093,COCOA/COCO_train2014_000000018011_irontray,Project team (self-reported),46,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Identity or context,0,0,6
+1094,COCOA/COCO_train2014_000000471136_elephant,Project team (self-reported),46,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+1095,VG/2315374_bench,Project team (self-reported),46,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1096,COCOA/COCO_train2014_000000385803_horse,Project team (self-reported),46,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+1097,COCOA/COCO_test2014_000000015537_door,Project team (self-reported),46,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1098,COCOA/COCO_val2014_000000428847_bicycle,Project team (self-reported),46,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+1099,VG/713559_refrigerator,Project team (self-reported),46,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1100,VG/2316312_whiteplate,Project team (self-reported),46,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Identity or context,0,0,6
+1101,VG/2321112_bench,Project team (self-reported),46,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1102,VG/2320833_sofa,Project team (self-reported),46,Surface-PMC,Shape-Aware,PD-MC,ABC,Surface-PMC + Shape-Aware + PD-MC,Comparably poor,2,2,2
+1103,VG/2321776_banana,Project team (self-reported),46,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1104,laion/000017927_bed,Project team (self-reported),46,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1105,VG/2320349_brownsuitcase,Project team (self-reported),47,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+1106,VG/2352103_surfboard,Project team (self-reported),47,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Surface continuity,0,6,0
+1107,COCOA/COCO_val2014_000000307573_bluesofa,Project team (self-reported),47,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+1108,COCOA/COCO_train2014_000000433101_sofa,Project team (self-reported),47,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+1109,VG/1159606_bicycle,Project team (self-reported),47,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1110,VG/2350143_bicycle,Project team (self-reported),47,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1111,free_images/pet-9040516_640_cat,Project team (self-reported),47,Shape-Aware,PD-MC,Surface-PMC,AC,Shape-Aware + Surface-PMC,Visually close,0,3,3
+1112,VG/2316872_coffeetable,Project team (self-reported),47,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1113,COCOA/COCO_val2014_000000051738_bed,Project team (self-reported),47,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1114,laion/000015080_leaf,Project team (self-reported),47,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1115,VG/1593144_bus,Project team (self-reported),47,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1116,COCOA/COCO_train2014_000000021260_wovenfruitbasket,Project team (self-reported),47,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Identity or context,0,0,6
+1117,COCOA/COCO_train2014_000000111103_redcabinet,Project team (self-reported),47,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1118,VG/2320395_bakingtray,Project team (self-reported),47,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+1119,VG/2316596_sink,Project team (self-reported),47,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1120,free_images/pexels-nathanjhilton-9462841_penguin,Project team (self-reported),47,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1121,COCOA/COCO_train2014_000000193222_sofa,Project team (self-reported),47,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1122,VG/2321082_bus,Project team (self-reported),47,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Identity or context,0,0,6
+1123,VG/2319803_cat,Project team (self-reported),47,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+1124,free_images/guitar-2141120_640_guitar,Project team (self-reported),47,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1125,VG/2320468_surfingboard,Project team (self-reported),47,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+1126,COCOA/COCO_train2014_000000329054_table,Project team (self-reported),47,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1127,free_images/pexels-polina-1620494681-27540341_horse,Project team (self-reported),47,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1128,VG/2350601_stopsign,Project team (self-reported),47,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1129,laion/000014215_refrigerator,Project team (self-reported),48,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1130,VG/2353091_zebra,Project team (self-reported),48,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Surface continuity,0,0,6
+1131,laion/000011234_chair,Project team (self-reported),48,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Identity or context,0,0,6
+1132,VG/2317872_suitcase,Project team (self-reported),48,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1133,laion/000016615_car,Project team (self-reported),48,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1134,COCOA/COCO_val2014_000000025972_bicycle,Project team (self-reported),48,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+1135,free_images/pexels-necip-duman-3299706-26694146_laptop,Project team (self-reported),48,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1136,COCOA/COCO_train2014_000000007890_table,Project team (self-reported),48,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1137,VG/2316669_bed,Project team (self-reported),48,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1138,VG/713392_redbus,Project team (self-reported),48,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1139,free_images/coins-1015125_640_potato,Project team (self-reported),48,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1140,VG/2315518_keyboard,Project team (self-reported),48,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1141,COCOA/COCO_train2014_000000174048_tray,Project team (self-reported),48,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1142,VG/2319230_elephant,Project team (self-reported),48,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1143,free_images/pexels-valeriya-18920421_sofa,Project team (self-reported),48,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1144,VG/2353224_elephant,Project team (self-reported),48,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1145,VG/2352550_elephant,Project team (self-reported),48,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+1146,COCOA/COCO_train2014_000000391084_stove,Project team (self-reported),48,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+1147,laion/000004416_whitehorse,Project team (self-reported),48,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1148,COCOA/COCO_train2014_000000021313_keyboard,Project team (self-reported),48,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+1149,COCOA/COCO_test2014_000000015537_table,Project team (self-reported),48,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1150,free_images/dairy-cattle-9018750_640_cow,Project team (self-reported),48,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1151,VG/2320715_mouse,Project team (self-reported),48,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1152,VG/2320949_lamp,Project team (self-reported),48,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+1153,VG/2322830_bird,Project team (self-reported),49,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1154,free_images/pexels-holodna-25149741_camera,Project team (self-reported),49,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+1155,VG/2318767_teddybear,Project team (self-reported),49,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1156,VG/2315986_cat,Project team (self-reported),49,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1157,VG/2322393_sofa,Project team (self-reported),49,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1158,COCOA/COCO_train2014_000000020150_yellowplate,Project team (self-reported),49,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1159,VG/1159822_horse,Project team (self-reported),49,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Identity or context,0,0,6
+1160,COCOA/COCO_train2014_000000239254_zebra,Project team (self-reported),49,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+1161,COCOA/COCO_train2014_000000044814_smallboat,Project team (self-reported),49,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1162,COCOA/COCO_train2014_000000111646_metalbakingtray,Project team (self-reported),49,Surface-PMC,PD-MC,Shape-Aware,ABC,Surface-PMC + PD-MC + Shape-Aware,Visually close,2,2,2
+1163,free_images/man-8493244_640_car,Project team (self-reported),49,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1164,COCOA/COCO_train2014_000000470055_knife,Project team (self-reported),49,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1165,COCOA/COCO_train2014_000000007890_greenplant,Project team (self-reported),49,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1166,VG/2317636_dog,Project team (self-reported),49,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1167,VG/2316491_whiteplate,Project team (self-reported),49,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1168,COCOA/COCO_val2014_000000555900_microwave,Project team (self-reported),49,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1169,VG/498191_keyboard,Project team (self-reported),49,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1170,COCOA/COCO_train2014_000000412755_whitesofa,Project team (self-reported),49,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+1171,free_images/pexels-chermitove-17345410_flower,Project team (self-reported),49,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Identity or context,0,6,0
+1172,VG/1159325_computer,Project team (self-reported),49,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1173,laion/000005768_car,Project team (self-reported),49,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1174,VG/713101_whitecar,Project team (self-reported),49,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1175,VG/2317232_refrigerator,Project team (self-reported),49,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1176,COCOA/COCO_train2014_000000357010_keyboard,Project team (self-reported),49,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1177,VG/1592427_redbus,Project team (self-reported),50,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1178,VG/2315548_skateboard,Project team (self-reported),50,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1179,VG/2320327_greencar,Project team (self-reported),50,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1180,VG/2322857_bottle,Project team (self-reported),50,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+1181,VG/2322390_cat,Project team (self-reported),50,PD-MC,Shape-Aware,Surface-PMC,ABC,PD-MC + Shape-Aware + Surface-PMC,Visually close,2,2,2
+1182,COCOA/COCO_val2014_000000283113_whiteplate,Project team (self-reported),50,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1183,VG/2316701_whiteplate,Project team (self-reported),50,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1184,VG/2322171_bed,Project team (self-reported),50,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1185,VG/2321166_sofa,Project team (self-reported),50,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1186,free_images/stray-8933778_640_dog,Project team (self-reported),50,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1187,laion/000016566_wallet,Project team (self-reported),50,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1188,VG/2315358_motorbike,Project team (self-reported),50,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1189,COCOA/COCO_train2014_000000070251_stool,Project team (self-reported),50,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1190,VG/2351241_pizza,Project team (self-reported),50,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1191,VG/2319166_greenplate,Project team (self-reported),50,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1192,COCOA/COCO_val2014_000000314188_cat,Project team (self-reported),50,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1193,COCOA/COCO_train2014_000000536934_laptop,Project team (self-reported),50,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+1194,VG/2321277_cat,Project team (self-reported),50,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1195,VG/1160192_yellowtaxi,Project team (self-reported),50,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1196,VG/2316664_cup,Project team (self-reported),50,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+1197,VG/2319026_rugbyball,Project team (self-reported),50,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1198,COCOA/COCO_test2014_000000034057_laptop,Project team (self-reported),50,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1199,laion/000012633_car,Project team (self-reported),50,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1200,VG/2351033_fork,Project team (self-reported),50,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+1201,VG/2350033_cat,Project team (self-reported),51,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1202,VG/2316897_sunumbrella,Project team (self-reported),51,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1203,COCOA/COCO_test2014_000000139050_pizza,Project team (self-reported),51,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1204,VG/2350312_motorcycle,Project team (self-reported),51,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1205,COCOA/COCO_train2014_000000020702_plate,Project team (self-reported),51,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+1206,VG/2321128_bus,Project team (self-reported),51,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1207,VG/2353988_laptop,Project team (self-reported),51,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+1208,COCOA/COCO_test2014_000000346170_bin,Project team (self-reported),51,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+1209,COCOA/COCO_test2014_000000289365_horse,Project team (self-reported),51,PD-MC,Shape-Aware,Surface-PMC,AB,PD-MC + Shape-Aware,Visually close,3,0,3
+1210,COCOA/COCO_train2014_000000504057_bowl,Project team (self-reported),51,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1211,VG/2352992_toilet,Project team (self-reported),51,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1212,VG/2350478_bench,Project team (self-reported),51,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1213,VG/1593266_yellowtaxi,Project team (self-reported),51,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Identity or context,6,0,0
+1214,COCOA/COCO_train2014_000000018292_bowl,Project team (self-reported),51,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1215,VG/2322198_motorbike,Project team (self-reported),51,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+1216,free_images/pexels-maria-fernanda-fotografia-333886702-13925674_stool,Project team (self-reported),51,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1217,COCOA/COCO_val2014_000000155591_laptop,Project team (self-reported),51,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1218,VG/713703_suitcase,Project team (self-reported),51,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1219,free_images/pexels-erika-andrade-1358382831-28347061_plate,Project team (self-reported),51,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Identity or context,0,6,0
+1220,COCOA/COCO_train2014_000000193454_dog,Project team (self-reported),51,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Surface continuity,0,0,6
+1221,VG/2317732_teddybear,Project team (self-reported),51,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1222,VG/2322311_motorbike,Project team (self-reported),51,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+1223,COCOA/COCO_train2014_000000007224_brokentree,Project team (self-reported),51,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1224,VG/2316470_bus,Project team (self-reported),51,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1225,VG/1159767_weddingcake,Project team (self-reported),52,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1226,COCOA/COCO_train2014_000000459515_pizza,Project team (self-reported),52,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1227,COCOA/COCO_train2014_000000462488_BigBen,Project team (self-reported),52,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1228,VG/2320659_redcar,Project team (self-reported),52,Shape-Aware,Surface-PMC,PD-MC,ABC,Shape-Aware + Surface-PMC + PD-MC,Comparably poor,2,2,2
+1229,VG/2322173_taxi,Project team (self-reported),52,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1230,VG/2319162_cat,Project team (self-reported),52,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+1231,VG/2315928_elephant,Project team (self-reported),52,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+1232,COCOA/COCO_val2014_000000369386_toilet,Project team (self-reported),52,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1233,VG/2317922_fork,Project team (self-reported),52,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1234,COCOA/COCO_train2014_000000238915_blackdog,Project team (self-reported),52,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1235,VG/285634_towel,Project team (self-reported),52,Shape-Aware,PD-MC,Surface-PMC,ABC,Shape-Aware + PD-MC + Surface-PMC,Visually close,2,2,2
+1236,VG/2316623_laptop,Project team (self-reported),52,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1237,VG/2352844_drinkcup,Project team (self-reported),52,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1238,VG/2317105_umbrella,Project team (self-reported),52,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+1239,COCOA/COCO_train2014_000000494341_sofa,Project team (self-reported),52,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+1240,COCOA/COCO_val2014_000000577385_thickcuttingboard,Project team (self-reported),52,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+1241,COCOA/COCO_train2014_000000201115_sprinkler,Project team (self-reported),52,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1242,VG/2352854_toilet,Project team (self-reported),52,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1243,VG/2316376_car,Project team (self-reported),52,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1244,VG/713923_yellowbus,Project team (self-reported),52,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1245,VG/150553_brownsofa,Project team (self-reported),52,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+1246,free_images/pexels-centre-for-ageing-better-55954677-17153156_chair,Project team (self-reported),52,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1247,VG/1159757_whitecar,Project team (self-reported),52,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+1248,VG/2322542_greenboat,Project team (self-reported),52,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1249,COCOA/COCO_train2014_000000203778_monitor,Project team (self-reported),53,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1250,VG/2316427_horse,Project team (self-reported),53,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+1251,COCOA/COCO_train2014_000000169245_elephant,Project team (self-reported),53,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1252,COCOA/COCO_train2014_000000441460_television,Project team (self-reported),53,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+1253,COCOA/COCO_val2014_000000221911_plate,Project team (self-reported),53,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1254,VG/1159932_elephant,Project team (self-reported),53,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1255,free_images/pexels-raymond-petrik-1448389535-27025478_book,Project team (self-reported),53,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1256,COCOA/COCO_train2014_000000490535_stove,Project team (self-reported),53,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Identity or context,6,0,0
+1257,free_images/camera-7889301_640_camera,Project team (self-reported),53,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1258,COCOA/COCO_train2014_000000024552_whiteplate,Project team (self-reported),53,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Surface continuity,6,0,0
+1259,COCOA/COCO_train2014_000000197888_plate,Project team (self-reported),53,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Identity or context,0,0,6
+1260,VG/713626_redbus,Project team (self-reported),53,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+1261,COCOA/COCO_test2014_000000231336_banana,Project team (self-reported),53,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1262,COCOA/COCO_train2014_000000288982_winebottle,Project team (self-reported),53,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1263,COCOA/COCO_train2014_000000062591_hamburger,Project team (self-reported),53,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Identity or context,0,6,0
+1264,VG/1592866_motorbike,Project team (self-reported),53,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1265,COCOA/COCO_val2014_000000581033_cat,Project team (self-reported),53,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1266,COCOA/COCO_val2014_000000013991_spoon,Project team (self-reported),53,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+1267,VG/1592335_van,Project team (self-reported),53,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1268,VG/713329_refrigerator,Project team (self-reported),53,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1269,VG/2315958_tomatosaucebottle,Project team (self-reported),53,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+1270,VG/2320604_bus,Project team (self-reported),53,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+1271,COCOA/COCO_val2014_000000023320_whiteplate,Project team (self-reported),53,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+1272,VG/2320298_surfingboard,Project team (self-reported),53,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1273,COCOA/COCO_val2014_000000224138_redplate,Project team (self-reported),54,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Identity or context,0,0,6
+1274,VG/2318432_cabinet,Project team (self-reported),54,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+1275,VG/1593200_bicycle,Project team (self-reported),54,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1276,VG/2316575_giraffe,Project team (self-reported),54,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1277,COCOA/COCO_train2014_000000009199_bed,Project team (self-reported),54,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1278,VG/1592269_brownsofa,Project team (self-reported),54,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1279,VG/1159304_cake,Project team (self-reported),54,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1280,COCOA/COCO_val2014_000000530630_whiteplate,Project team (self-reported),54,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1281,VG/2353081_toilet,Project team (self-reported),54,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1282,VG/498409_horse,Project team (self-reported),54,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+1283,VG/2316355_shovel,Project team (self-reported),54,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+1284,VG/1592614_surfingboard,Project team (self-reported),54,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1285,VG/2316019_bread,Project team (self-reported),54,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Surface continuity,0,6,0
+1286,VG/2315833_cake,Project team (self-reported),54,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Identity or context,6,0,0
+1287,VG/2319129_bus,Project team (self-reported),54,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1288,laion/000004394_redbeanbag,Project team (self-reported),54,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+1289,COCOA/COCO_train2014_000000534849_bluebus,Project team (self-reported),54,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1290,VG/2353465_bench,Project team (self-reported),54,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1291,VG/285800_fish,Project team (self-reported),54,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1292,COCOA/COCO_val2014_000000550643_pot,Project team (self-reported),54,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Identity or context,0,0,6
+1293,COCOA/COCO_train2014_000000020702_babyseat,Project team (self-reported),54,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1294,COCOA/COCO_val2014_000000190656_bakingtray,Project team (self-reported),54,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1295,VG/1593103_redsofa,Project team (self-reported),54,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1296,free_images/pexels-merve-205352359-13760155_bluebox,Project team (self-reported),54,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+1297,VG/2350736_phone,Project team (self-reported),55,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+1298,VG/2352476_airplane,Project team (self-reported),55,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+1299,VG/2317406_bench,Project team (self-reported),55,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1300,VG/1593190_redbus,Project team (self-reported),55,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1301,VG/2316580_whitedoor,Project team (self-reported),55,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1302,COCOA/COCO_train2014_000000475578_pizza,Project team (self-reported),55,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Identity or context,6,0,0
+1303,VG/2317521_pizza,Project team (self-reported),55,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+1304,VG/2353722_cat,Project team (self-reported),55,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1305,VG/2316173_whiteplate,Project team (self-reported),55,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1306,free_images/pexels-alimuart-27788841_bench,Project team (self-reported),55,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1307,COCOA/COCO_test2014_000000014909_TV,Project team (self-reported),55,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1308,COCOA/COCO_train2014_000000317896_fryingpan,Project team (self-reported),55,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+1309,VG/2353654_sheep,Project team (self-reported),55,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1310,free_images/butterfly-8422900_640_flower,Project team (self-reported),55,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Identity or context,6,0,0
+1311,COCOA/COCO_train2014_000000426656_bench,Project team (self-reported),55,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1312,COCOA/COCO_train2014_000000523536_chair,Project team (self-reported),55,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1313,VG/2318355_cat,Project team (self-reported),55,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1314,VG/713369_yellowtaxi,Project team (self-reported),55,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1315,VG/2350946_bathtub,Project team (self-reported),55,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1316,COCOA/COCO_train2014_000000052433_plate,Project team (self-reported),55,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+1317,free_images/chameleon-8094345_640_chameleon,Project team (self-reported),55,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Surface continuity,0,6,0
+1318,VG/2318095_bench,Project team (self-reported),55,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+1319,laion/000013415_pants,Project team (self-reported),55,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Identity or context,0,6,0
+1320,VG/2352896_firehydrant,Project team (self-reported),55,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1321,VG/2316204_horse,Project team (self-reported),56,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1322,free_images/pexels-homnaychupgi-28220699_book,Project team (self-reported),56,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1323,VG/2321501_bench,Project team (self-reported),56,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+1324,laion/000000634_guitar,Project team (self-reported),56,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1325,VG/2322237_giraffe,Project team (self-reported),56,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1326,COCOA/COCO_train2014_000000468357_laptop,Project team (self-reported),56,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+1327,VG/1159773_teddybear,Project team (self-reported),56,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+1328,COCOA/COCO_train2014_000000545033_pot,Project team (self-reported),56,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+1329,VG/2322576_sofa,Project team (self-reported),56,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+1330,laion/000015774_sunglasses,Project team (self-reported),56,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+1331,VG/2350636_bicycle,Project team (self-reported),56,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+1332,free_images/office-925806_640_cup,Project team (self-reported),56,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1333,VG/2319890_keyboard,Project team (self-reported),56,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1334,VG/2317433_bench,Project team (self-reported),56,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1335,free_images/bird-8951872_640_bird,Project team (self-reported),56,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1336,laion/000010657_car,Project team (self-reported),56,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1337,COCOA/COCO_train2014_000000237419_sofa,Project team (self-reported),56,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1338,COCOA/COCO_train2014_000000024231_blacktray,Project team (self-reported),56,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+1339,COCOA/COCO_train2014_000000024091_car,Project team (self-reported),56,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+1340,VG/1591864_browntable,Project team (self-reported),56,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1341,VG/2320873_motorbike,Project team (self-reported),56,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1342,COCOA/COCO_train2014_000000008405_flower,Project team (self-reported),56,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1343,VG/1160240_bed,Project team (self-reported),56,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1344,COCOA/COCO_val2014_000000473370_laptop,Project team (self-reported),56,PD-MC,Shape-Aware,Surface-PMC,BC,Shape-Aware + Surface-PMC,Visually close,0,3,3
+1345,VG/2316029_elephant,Project team (self-reported),57,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+1346,COCOA/COCO_val2014_000000143450_cake,Project team (self-reported),57,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1347,VG/285857_pinkbicycle,Project team (self-reported),57,PD-MC,Surface-PMC,Shape-Aware,B,Surface-PMC,Shape or completeness,0,6,0
+1348,VG/2350058_bluetruck,Project team (self-reported),57,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+1349,COCOA/COCO_val2014_000000123599_zebra,Project team (self-reported),57,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1350,VG/2317767_cat,Project team (self-reported),57,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1351,VG/1159508_bed,Project team (self-reported),57,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1352,VG/2315602_blackumbrella,Project team (self-reported),57,Shape-Aware,PD-MC,Surface-PMC,A,Shape-Aware,Shape or completeness,0,0,6
+1353,VG/2316873_cabinet,Project team (self-reported),57,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1354,COCOA/COCO_train2014_000000154068_airplane,Project team (self-reported),57,PD-MC,Surface-PMC,Shape-Aware,A,PD-MC,Shape or completeness,6,0,0
+1355,VG/2351791_boat,Project team (self-reported),57,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1356,free_images/samsung-memory-zoiIncvoQtE-unsplash_phone,Project team (self-reported),57,PD-MC,Shape-Aware,Surface-PMC,B,Shape-Aware,Shape or completeness,0,0,6
+1357,VG/2322211_umbrella,Project team (self-reported),57,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1358,COCOA/COCO_train2014_000000024608_motorcycle,Project team (self-reported),57,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1359,VG/1592016_bed,Project team (self-reported),57,Shape-Aware,Surface-PMC,PD-MC,A,Shape-Aware,Shape or completeness,0,0,6
+1360,COCOA/COCO_train2014_000000411334_cat,Project team (self-reported),57,PD-MC,Shape-Aware,Surface-PMC,A,PD-MC,Shape or completeness,6,0,0
+1361,VG/2317764_cat,Project team (self-reported),57,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1362,free_images/man-8926813_640_guitar,Project team (self-reported),57,Surface-PMC,PD-MC,Shape-Aware,B,PD-MC,Shape or completeness,6,0,0
+1363,VG/2321206_bench,Project team (self-reported),57,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+1364,free_images/computer-5837248_640_laptop,Project team (self-reported),57,Shape-Aware,PD-MC,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1365,VG/2353280_cat,Project team (self-reported),57,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Surface continuity,0,0,6
+1366,free_images/pexels-jonathanborba-28407210_cup,Project team (self-reported),57,PD-MC,Shape-Aware,Surface-PMC,C,Surface-PMC,Shape or completeness,0,6,0
+1367,COCOA/COCO_train2014_000000024779_firehydrant,Project team (self-reported),57,PD-MC,Shape-Aware,Surface-PMC,ABC,PD-MC + Shape-Aware + Surface-PMC,Visually close,2,2,2
+1368,VG/2322493_bus,Project team (self-reported),57,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1369,free_images/horse-8193368_640_horse,Project team (self-reported),58,Surface-PMC,Shape-Aware,PD-MC,A,Surface-PMC,Shape or completeness,0,6,0
+1370,free_images/pexels-houssam-benamara-542776584-18313465_umbrella,Project team (self-reported),58,Shape-Aware,Surface-PMC,PD-MC,B,Surface-PMC,Shape or completeness,0,6,0
+1371,COCOA/COCO_train2014_000000192867_television,Project team (self-reported),58,Surface-PMC,Shape-Aware,PD-MC,B,Shape-Aware,Shape or completeness,0,0,6
+1372,VG/1160113_bookshelf,Project team (self-reported),58,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1373,VG/2315992_microwave,Project team (self-reported),58,Surface-PMC,Shape-Aware,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1374,VG/1593053_surfingboard,Project team (self-reported),58,Surface-PMC,PD-MC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1375,VG/2322502_horse,Project team (self-reported),58,PD-MC,Surface-PMC,Shape-Aware,C,Shape-Aware,Shape or completeness,0,0,6
+1376,VG/2352475_umbrella,Project team (self-reported),58,Shape-Aware,PD-MC,Surface-PMC,B,PD-MC,Shape or completeness,6,0,0
+1377,COCOA/COCO_test2014_000000269573_guitar,Project team (self-reported),58,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+1378,VG/107927_greycar,Project team (self-reported),58,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+1379,COCOA/COCO_train2014_000000338134_flowerpot,Project team (self-reported),58,Shape-Aware,Surface-PMC,PD-MC,C,PD-MC,Shape or completeness,6,0,0
+1380,free_images/camera-8191564_640_camera,Project team (self-reported),58,Surface-PMC,PD-MC,Shape-Aware,A,Surface-PMC,Shape or completeness,0,6,0
+1381,free_images/pexels-jvdm-2078478_penguin,Project team (self-reported),58,Shape-Aware,Surface-PMC,PD-MC,BC,Surface-PMC + PD-MC,Visually close,3,3,0

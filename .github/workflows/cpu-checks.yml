@@ -1,0 +1,39 @@
+name: CPU reproducibility
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  offline-checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version-file: .python-version
+          cache: pip
+          cache-dependency-path: requirements/*.lock
+      - name: Install locked CPU environment
+        run: python scripts/setup_cpu.py
+      - name: Run Python and Bash regressions and synthetic smoke
+        run: |
+          source .venv-cpu/bin/activate
+          bash scripts/check.sh
+      - name: Verify published research evidence
+        run: .venv-cpu/bin/python scripts/verify_published_results.py
+      - name: Build source and wheel distributions
+        run: .venv-cpu/bin/python -m build --no-isolation
+      - name: Check experiment contracts and submission plan
+        run: |
+          source .venv-cpu/bin/activate
+          for config in configs/baseline.json configs/annotated.json configs/lisa-reference.json configs/smoke.json; do
+            amodal config "$config" > /dev/null
+          done
+          amodal plan --config configs/baseline.json --cache-dir .amodal-cache --output-dir output/ci-plan
+          git diff --exit-code

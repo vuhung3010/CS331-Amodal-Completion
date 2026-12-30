@@ -1,0 +1,5032 @@
+{
+  "exploratory": true,
+  "prior_rejection_retained": true,
+  "coverage_minimum": 1394,
+  "paired_image_draws": 5000,
+  "bootstrap_seed": 20261110,
+  "nominal": true,
+  "original": {
+    "full": {
+      "n": 2565,
+      "estimate": {
+        "CLIP": {
+          "control": 28.15974118275143,
+          "method": 28.27342446599688,
+          "control_n": 1394,
+          "method_n": 1400,
+          "relative_gain_percent": 0.4037085515369869,
+          "absolute_ci": [
+            0.02719352377568507,
+            0.2009737129847022
+          ],
+          "relative_ci_percent": [
+            0.09652269240673536,
+            0.715324369134577
+          ],
+          "undefined_bootstrap_samples": 0,
+          "image_clusters": 2379
+        },
+        "LPIPS": {
+          "control": 0.6144084983053263,
+          "method": 0.6059411140155142,
+          "control_n": 2565,
+          "method_n": 2565,
+          "relative_gain_percent": 1.378135932879671,
+          "absolute_ci": [
+            0.005765849995488159,
+            0.011293216835280579
+          ],
+          "relative_ci_percent": [
+            0.9409880299885326,
+            1.8356845363467105
+          ],
+          "undefined_bootstrap_samples": 0,
+          "image_clusters": 2379
+        },
+        "Feature Similarity": {
+          "control": 0.3496083703538363,
+          "method": 0.3588605271619663,
+          "control_n": 2565,
+          "method_n": 2565,
+          "relative_gain_percent": 2.6464345801463427,
+          "absolute_ci": [
+            0.00672617030403567,
+            0.011806767357736812
+          ],
+          "relative_ci_percent": [
+            1.9207664084501035,
+            3.3918843783138866
+          ],
+          "undefined_bootstrap_samples": 0,
+          "image_clusters": 2379
+        },
+        "SSIM": {
+          "control": 0.4456237684381772,
+          "method": 0.4522213031669197,
+          "control_n": 2565,
+          "method_n": 2565,
+          "relative_gain_percent": 1.4805167937665389,
+          "absolute_ci": [
+            0.0037682722563931875,
+            0.009567701137132503
+          ],
+          "relative_ci_percent": [
+            0.844951539366187,
+            2.1521871138619475
+          ],
+          "undefined_bootstrap_samples": 0,
+          "image_clusters": 2379
+        }
+      },
+      "common_clip": 1387,
+      "shared_control_clip": 28.16074478600467,
+      "shared_candidate_clip": 28.281982497508867
+    },
+    "unseen": {
+      "n": 2017,
+      "estimate": {
+        "CLIP": {
+          "control": 28.155728074247612,
+          "method": 28.314720946497413,
+          "control_n": 1015,
+          "method_n": 1013,
+          "relative_gain_percent": 0.5646910349131489,
+          "absolute_ci": [
+            0.05275859920547843,
+            0.2594332008271335
+          ],
+          "relative_ci_percent": [
+            0.1871945521222756,
+            0.9241705824716965
+          ],
+          "undefined_bootstrap_samples": 0,
+          "image_clusters": 1900
+        },
+        "LPIPS": {
+          "control": 0.642323846997574,
+          "method": 0.6370868225465125,
+          "control_n": 2017,
+          "method_n": 2017,
+          "relative_gain_percent": 0.8153246178763367,
+          "absolute_ci": [
+            0.0026341308748617427,
+            0.007819512384808809
+          ],
+          "relative_ci_percent": [
+            0.4101973452207214,
+            1.2180292279800555
+          ],
+          "undefined_bootstrap_samples": 0,
+          "image_clusters": 1900
+        },
+        "Feature Similarity": {
+          "control": 0.32246654973091554,
+          "method": 0.3285152267998968,
+          "control_n": 2017,
+          "method_n": 2017,
+          "relative_gain_percent": 1.8757533375255908,
+          "absolute_ci": [
+            0.0036458966158175385,
+            0.008386380527972238
+          ],
+          "relative_ci_percent": [
+            1.1199564850100545,
+            2.6022325801809143
+          ],
+          "undefined_bootstrap_samples": 0,
+          "image_clusters": 1900
+        },
+        "SSIM": {
+          "control": 0.41394108711609345,
+          "method": 0.4171067849995305,
+          "control_n": 2017,
+          "method_n": 2017,
+          "relative_gain_percent": 0.764770152557777,
+          "absolute_ci": [
+            0.0005850553014043497,
+            0.00577987435990389
+          ],
+          "relative_ci_percent": [
+            0.1401779730422879,
+            1.3924538154298156
+          ],
+          "undefined_bootstrap_samples": 0,
+          "image_clusters": 1900
+        }
+      },
+      "common_clip": 1010,
+      "shared_control_clip": 28.157148636921796,
+      "shared_candidate_clip": 28.314099024782088
+    },
+    "geometry": {
+      "objects": 321,
+      "annotation_manifest_sha256": "f0e0bc47f7f4fdf9fb0cb8f6388826e16c06b6a670fd40a95402e6d091e57a9c",
+      "rows": [
+        {
+          "id": "COCOA/COCO_train2014_000000002178_sheep",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000002178",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000007890_table",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000007890",
+          "occlusion_bin": "[60,70)",
+          "control": {
+            "full_iou": 0.46257350965700467,
+            "hidden_iou": 0.1540615900903124
+          },
+          "method": {
+            "full_iou": 0.8821320763134024,
+            "hidden_iou": 0.8397503494617063
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000009016_sofa",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000009016",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.42539933902506194,
+            "hidden_iou": 0.015244958769316056
+          },
+          "method": {
+            "full_iou": 0.47424273645167936,
+            "hidden_iou": 0.13433556306461622
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000009199_bed",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000009199",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.6278828234912824,
+            "hidden_iou": 3.884702043353275e-05
+          },
+          "method": {
+            "full_iou": 0.7697219664886761,
+            "hidden_iou": 0.020072992700729927
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000012372_table",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000012372",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000013468_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000013468",
+          "occlusion_bin": "[50,60)",
+          "control": {
+            "full_iou": 0.8292311623831776,
+            "hidden_iou": 0.7566229677792548
+          },
+          "method": {
+            "full_iou": 0.9578841352105584,
+            "hidden_iou": 0.955294590957646
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000013720_table",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000013720",
+          "occlusion_bin": "[80,100]",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000014484_house",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000014484",
+          "occlusion_bin": "[60,70)",
+          "control": {
+            "full_iou": 0.4603654410106023,
+            "hidden_iou": 0.1291104787826302
+          },
+          "method": {
+            "full_iou": 0.8868908809058434,
+            "hidden_iou": 0.8270242178567716
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000018072_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000018072",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9496554807084612,
+            "hidden_iou": 0.8550392670157068
+          },
+          "method": {
+            "full_iou": 0.9302834215726202,
+            "hidden_iou": 0.5832589285714286
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000018072_mousepad",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000018072",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.9850909673514437,
+            "hidden_iou": 0.9751405636691538
+          },
+          "method": {
+            "full_iou": 0.9841107625589848,
+            "hidden_iou": 0.9637034434293745
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000018155_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000018155",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000018155_sofa",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000018155",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.9674152911818646,
+            "hidden_iou": 0.9661381799432843
+          },
+          "method": {
+            "full_iou": 0.9885833773974907,
+            "hidden_iou": 0.9895494150503867
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000018211_bed",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000018211",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.9709051240381766,
+            "hidden_iou": 0.9220954668267788
+          },
+          "method": {
+            "full_iou": 0.9913607900800249,
+            "hidden_iou": 0.982484358161903
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000018292_bowl",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000018292",
+          "occlusion_bin": "[60,70)",
+          "control": {
+            "full_iou": 0.9688250487108614,
+            "hidden_iou": 0.9652530533147055
+          },
+          "method": {
+            "full_iou": 0.9919758309529624,
+            "hidden_iou": 0.9991673153159676
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000018385_bear",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000018385",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.7735622535431226,
+            "hidden_iou": 0.04329135383870186
+          },
+          "method": {
+            "full_iou": 0.7772739683282628,
+            "hidden_iou": 0.053984111699566684
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000018473_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000018473",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000018555_bench",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000018555",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.8175255571338751,
+            "hidden_iou": 0.08739342265529841
+          },
+          "method": {
+            "full_iou": 0.8183723367097451,
+            "hidden_iou": 0.08751902587519025
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000018647_zebra",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000018647",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000019863_train",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000019863",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000020013_bench",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000020013",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.9420696877380046,
+            "hidden_iou": 0.901110104213865
+          },
+          "method": {
+            "full_iou": 0.9446884889707619,
+            "hidden_iou": 0.8944500055611166
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000020039_house",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000020039",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.9369797941079838,
+            "hidden_iou": 0.8734047467806202
+          },
+          "method": {
+            "full_iou": 0.8732526199230388,
+            "hidden_iou": 0.7685124262677333
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000020583_toilet",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000020583",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000020601_bowl",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000020601",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000020652_toilet",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000020652",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000020677_bowl",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000020677",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.8625571399331378,
+            "hidden_iou": 0.1452643811737362
+          },
+          "method": {
+            "full_iou": 0.860183037673165,
+            "hidden_iou": 0.3975803778588001
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000020692_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000020692",
+          "occlusion_bin": "[60,70)",
+          "control": {
+            "full_iou": 0.9202100921093485,
+            "hidden_iou": 0.8871187356620238
+          },
+          "method": {
+            "full_iou": 0.9201571648234668,
+            "hidden_iou": 0.8870580630804851
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000020702_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000020702",
+          "occlusion_bin": "[50,60)",
+          "control": {
+            "full_iou": 0.5556379821958457,
+            "hidden_iou": 0.25498539311571194
+          },
+          "method": {
+            "full_iou": 0.5747115322632631,
+            "hidden_iou": 0.29515474378488077
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000020857_egg",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000020857",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9819812540400775,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9831117934628903,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000021313_keyboard",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000021313",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9662162797476329,
+            "hidden_iou": 0.7227575982209044
+          },
+          "method": {
+            "full_iou": 0.9299690652825966,
+            "hidden_iou": 0.25611564121571534
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000021320_chair",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000021320",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000021345_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000021345",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.6990477596515834,
+            "hidden_iou": 0.02256351915054987
+          },
+          "method": {
+            "full_iou": 0.7011901517216317,
+            "hidden_iou": 0.021330383946911044
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000024086_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000024086",
+          "occlusion_bin": "[80,100]",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000024091_car",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000024091",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9415525114155251,
+            "hidden_iou": 0.024551831644583008
+          },
+          "method": {
+            "full_iou": 0.9621953389076677,
+            "hidden_iou": 0.19497307001795333
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000024266_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000024266",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000024428_banana",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000024428",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000024861_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000024861",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9560641681648459,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9575900652353081,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000024882_banana",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000024882",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.7135514018691589,
+            "hidden_iou": 0.03481600792962458
+          },
+          "method": {
+            "full_iou": 0.7135514018691589,
+            "hidden_iou": 0.03481600792962458
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000027270_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000027270",
+          "occlusion_bin": "[70,80)",
+          "control": {
+            "full_iou": 0.7453164577449402,
+            "hidden_iou": 0.6695376570301729
+          },
+          "method": {
+            "full_iou": 0.9049151727842146,
+            "hidden_iou": 0.8754177395496631
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000027626_bed",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000027626",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000028588_clock",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000028588",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9877870823314816,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9875433042152199,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000031671_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000031671",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000033332_toilet",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000033332",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000033332_mirror",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000033332",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000034387_bed",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000034387",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000037566_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000037566",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000039716_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000039716",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9179337496606028,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.9638659204895335,
+            "hidden_iou": 0.38654841093865483
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000041649_elephant",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000041649",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.8530394637717553,
+            "hidden_iou": 0.08631826189078097
+          },
+          "method": {
+            "full_iou": 0.8941599489647973,
+            "hidden_iou": 0.5451574569221628
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000044814_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000044814",
+          "occlusion_bin": "[50,60)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000047387_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000047387",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000048825_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000048825",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000050592_door",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000050592",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9842221303568968,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9826825569461252,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000051281_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000051281",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9603086419753086,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9665529150563276,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000052433_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000052433",
+          "occlusion_bin": "[60,70)",
+          "control": {
+            "full_iou": 0.5953092321481924,
+            "hidden_iou": 0.4253545270375565
+          },
+          "method": {
+            "full_iou": 0.7872729971794745,
+            "hidden_iou": 0.6884499652804568
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000052433_fish",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000052433",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.5460446247464503,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.7476771430879858,
+            "hidden_iou": 0.031630170316301706
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000056971_sheep",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000056971",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000058385_elephant",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000058385",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000058731_clock",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000058731",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.9389395393474088,
+            "hidden_iou": 0.7676618386047886
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000059082_bed",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000059082",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000060172_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000060172",
+          "occlusion_bin": "[80,100]",
+          "control": {
+            "full_iou": 0.9809083978742915,
+            "hidden_iou": 0.9825426202085632
+          },
+          "method": {
+            "full_iou": 0.9771043124275044,
+            "hidden_iou": 0.9882830465864996
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000061626_elephant",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000061626",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000064111_toilet",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000064111",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.800586679601335,
+            "hidden_iou": 0.39481813024018153
+          },
+          "method": {
+            "full_iou": 0.8771457305020287,
+            "hidden_iou": 0.791040993473991
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000068717_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000068717",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000084214_keyboard",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000084214",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9591544493692465,
+            "hidden_iou": 0.43373493975903615
+          },
+          "method": {
+            "full_iou": 0.9658084729600872,
+            "hidden_iou": 0.48633879781420764
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000085666_gun",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000085666",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000096378_sheep",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000096378",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000101531_pizza",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000101531",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.6014821210159004,
+            "hidden_iou": 0.04507874015748031
+          },
+          "method": {
+            "full_iou": 0.6604072235412619,
+            "hidden_iou": 0.16161417322834645
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000108113_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000108113",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.5717540807026266,
+            "hidden_iou": 0.02681434947925277
+          },
+          "method": {
+            "full_iou": 0.5725628461570494,
+            "hidden_iou": 0.026546598821638994
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000108314_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000108314",
+          "occlusion_bin": "[50,60)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000108819_train",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000108819",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.6938240224974311,
+            "hidden_iou": 0.014710208884966167
+          },
+          "method": {
+            "full_iou": 0.7113845321795566,
+            "hidden_iou": 0.046056503825779874
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000109106_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000109106",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9527434410000148,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.921786374116698,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000110979_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000110979",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000116675_jeep",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000116675",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9164846104919665,
+            "hidden_iou": 0.7053729580791183
+          },
+          "method": {
+            "full_iou": 0.9185199545794445,
+            "hidden_iou": 0.7246866918639348
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000116677_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000116677",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9534754744885383,
+            "hidden_iou": 0.132569558101473
+          },
+          "method": {
+            "full_iou": 0.9580410899385513,
+            "hidden_iou": 0.12550607287449392
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000117418_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000117418",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.46858898515323844,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.47010968396470204,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000119294_train",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000119294",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9628404391843719,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.962785216721944,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000119805_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000119805",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000132656_bird",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000132656",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000134085_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000134085",
+          "occlusion_bin": "[70,80)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000137514_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000137514",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9770943027398556,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9733158906786874,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000142428_horse",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000142428",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.8364895668946168,
+            "hidden_iou": 0.508017355215997
+          },
+          "method": {
+            "full_iou": 0.8391959798994975,
+            "hidden_iou": 0.4945553539019964
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000142649_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000142649",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.968458762409613,
+            "hidden_iou": 0.0031645569620253164
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000143339_firehydrant",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000143339",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000145292_bench",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000145292",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.8432649516986866,
+            "hidden_iou": 0.7635843259396439
+          },
+          "method": {
+            "full_iou": 0.8642537980339589,
+            "hidden_iou": 0.8022624031352988
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000147392_bed",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000147392",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.620928557754542,
+            "hidden_iou": 0.3256955317355173
+          },
+          "method": {
+            "full_iou": 0.4912818723544913,
+            "hidden_iou": 0.12582495528279775
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000152299_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000152299",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000153202_laptop",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000153202",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9803166923246096,
+            "hidden_iou": 0.41277472527472525
+          },
+          "method": {
+            "full_iou": 0.9761252392295089,
+            "hidden_iou": 0.4111027756939235
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000157181_bench",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000157181",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000160463_laptop",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000160463",
+          "occlusion_bin": "[50,60)",
+          "control": {
+            "full_iou": 0.23613694205168365,
+            "hidden_iou": 0.39114945842428234
+          },
+          "method": {
+            "full_iou": 0.48941326681404945,
+            "hidden_iou": 0.7968728729507399
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000163068_car",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000163068",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.7654244091491055,
+            "hidden_iou": 0.15305353964124332
+          },
+          "method": {
+            "full_iou": 0.7646815129794502,
+            "hidden_iou": 0.43770006498351344
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000168116_flower",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000168116",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9021912143165286,
+            "hidden_iou": 0.45436477602813025
+          },
+          "method": {
+            "full_iou": 0.9019662357320483,
+            "hidden_iou": 0.18049741442994335
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000168963_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000168963",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.7960455155107515,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.8700354191263282,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000169245_elephant",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000169245",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.783188849226585,
+            "hidden_iou": 0.06507662421756961
+          },
+          "method": {
+            "full_iou": 0.9264826315430287,
+            "hidden_iou": 0.8423961096374889
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000170902_truck",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000170902",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.8156592273498007,
+            "hidden_iou": 0.5398435236163431
+          },
+          "method": {
+            "full_iou": 0.8457324574638472,
+            "hidden_iou": 0.6548202614379085
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000173150_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000173150",
+          "occlusion_bin": "[50,60)",
+          "control": {
+            "full_iou": 0.667656232008851,
+            "hidden_iou": 0.3754928723081589
+          },
+          "method": {
+            "full_iou": 0.9927264899932922,
+            "hidden_iou": 0.9953532507679365
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000176904_bird",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000176904",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000182020_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000182020",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000182604_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000182604",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000190360_car",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000190360",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9222060349834795,
+            "hidden_iou": 0.63007487082147
+          },
+          "method": {
+            "full_iou": 0.9767265873752445,
+            "hidden_iou": 0.9899011150852094
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000192759_sofa",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000192759",
+          "occlusion_bin": "[60,70)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000193166_car",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000193166",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.8601787392668823,
+            "hidden_iou": 0.5672978367589147
+          },
+          "method": {
+            "full_iou": 0.8617463450644328,
+            "hidden_iou": 0.5724954361896333
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000193222_sofa",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000193222",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9421798427230939,
+            "hidden_iou": 0.6797168098753479
+          },
+          "method": {
+            "full_iou": 0.8577815606167332,
+            "hidden_iou": 0.05420074349442379
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000193254_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000193254",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.924840581786917,
+            "hidden_iou": 0.1372854914196568
+          },
+          "method": {
+            "full_iou": 0.9412099042511332,
+            "hidden_iou": 0.36622484045164455
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000193254_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000193254",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.9599656541805303,
+            "hidden_iou": 0.9373848987108656
+          },
+          "method": {
+            "full_iou": 0.969935691318328,
+            "hidden_iou": 0.9550157775005503
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000193340_toycar",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000193340",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000193690_giraffe",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000193690",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000193707_cow",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000193707",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9589372463565302,
+            "hidden_iou": 0.05170630816959669
+          },
+          "method": {
+            "full_iou": 0.9575552291597974,
+            "hidden_iou": 0.05654761904761905
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000193819_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000193819",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000195058_table",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000195058",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.7480077144208725,
+            "hidden_iou": 0.009664209664209665
+          },
+          "method": {
+            "full_iou": 0.8282881212463219,
+            "hidden_iou": 0.027090008738712496
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000197888_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000197888",
+          "occlusion_bin": "[50,60)",
+          "control": {
+            "full_iou": 0.9557607763983742,
+            "hidden_iou": 0.9332290778125296
+          },
+          "method": {
+            "full_iou": 0.903594855637622,
+            "hidden_iou": 0.8427949444139156
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000203778_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000203778",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9503730092724768,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.948648883482492,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000203778_keyboard",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000203778",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.8433993514824923,
+            "hidden_iou": 0.3949471881244647
+          },
+          "method": {
+            "full_iou": 0.784847808290541,
+            "hidden_iou": 0.5519101123595506
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000206371_toilet",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000206371",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9617458733787146,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9666889665879859,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000206656_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000206656",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9298956378404679,
+            "hidden_iou": 0.2961762799740765
+          },
+          "method": {
+            "full_iou": 0.9334990738998227,
+            "hidden_iou": 0.3132999443516973
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000228244_giraffe",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000228244",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000233434_bed",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000233434",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.2791626730054058,
+            "hidden_iou": 0.007021993998824512
+          },
+          "method": {
+            "full_iou": 0.4143988712781701,
+            "hidden_iou": 0.11807832704324692
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000236028_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000236028",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000236028_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000236028",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.969168408789876,
+            "hidden_iou": 0.5104867431737238
+          },
+          "method": {
+            "full_iou": 0.9670683945742852,
+            "hidden_iou": 0.5210619469026548
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000236596_keyboard",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000236596",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.8549952955264734,
+            "hidden_iou": 0.5377423033067275
+          },
+          "method": {
+            "full_iou": 0.7420418775045391,
+            "hidden_iou": 0.37653446647780925
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000237419_sofa",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000237419",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.3987255548231158,
+            "hidden_iou": 0.002661164932424351
+          },
+          "method": {
+            "full_iou": 0.43428228860522583,
+            "hidden_iou": 0.019690199582960977
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000238453_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000238453",
+          "occlusion_bin": "[60,70)",
+          "control": {
+            "full_iou": 0.3353670937563555,
+            "hidden_iou": 0.22347742299897
+          },
+          "method": {
+            "full_iou": 0.5945652811162573,
+            "hidden_iou": 0.4778291457286432
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000239323_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000239323",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000248755_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000248755",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9355192395195465,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9618375959441471,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000253265_laptop",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000253265",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9643496465305379,
+            "hidden_iou": 0.009569377990430622
+          },
+          "method": {
+            "full_iou": 0.9635012135922331,
+            "hidden_iou": 0.007961783439490446
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000256028_elephant",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000256028",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000259760_bed",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000259760",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000267560_sofa",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000267560",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.5439460863440261,
+            "hidden_iou": 0.03578299741761577
+          },
+          "method": {
+            "full_iou": 0.9716277915259465,
+            "hidden_iou": 0.9451202669406786
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000267560_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000267560",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000268546_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000268546",
+          "occlusion_bin": "[70,80)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000277718_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000277718",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.924592778220754,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9267357335012306,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000286692_bed",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000286692",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000290719_refrigerator",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000290719",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000293265_giraffe",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000293265",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000309599_airplane",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000309599",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000324000_laptop",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000324000",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.7620896982250223,
+            "hidden_iou": 0.5266362252663622
+          },
+          "method": {
+            "full_iou": 0.8232134780642243,
+            "hidden_iou": 0.663611676849966
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000327563_monkey",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000327563",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9196850025704538,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9193074158771644,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000329054_table",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000329054",
+          "occlusion_bin": "[50,60)",
+          "control": {
+            "full_iou": 0.8339640491958372,
+            "hidden_iou": 0.7582380404628188
+          },
+          "method": {
+            "full_iou": 0.9337486066487444,
+            "hidden_iou": 0.9080426182341306
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000357010_keyboard",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000357010",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.789472430629987,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9491760850983,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000359726_can",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000359726",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000362365_bear",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000362365",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.984899303452453,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9858405671351114,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000372460_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000372460",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000385803_horse",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000385803",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.8988908950219242,
+            "hidden_iou": 0.6284063981042654
+          },
+          "method": {
+            "full_iou": 0.9039200510543539,
+            "hidden_iou": 0.6367280285035629
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000386778_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000386778",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000391525_sofa",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000391525",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000400199_zebra",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000400199",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000403687_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000403687",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000409367_laptop",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000409367",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.6399251792580276,
+            "hidden_iou": 0.05012150668286756
+          },
+          "method": {
+            "full_iou": 0.85011641443539,
+            "hidden_iou": 0.3049907578558225
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000411083_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000411083",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.9235793827925075,
+            "hidden_iou": 0.8091492987285358
+          },
+          "method": {
+            "full_iou": 0.9593831653602091,
+            "hidden_iou": 0.9592160097239104
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000411334_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000411334",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.7815417534771102,
+            "hidden_iou": 0.005849871521513313
+          },
+          "method": {
+            "full_iou": 0.779269638874496,
+            "hidden_iou": 0.005089197767319689
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000411717_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000411717",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.9225056702243057,
+            "hidden_iou": 0.9901954923178096
+          },
+          "method": {
+            "full_iou": 0.9382574491996477,
+            "hidden_iou": 0.989945073085812
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000411750_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000411750",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.7502339940325058,
+            "hidden_iou": 0.020416666666666666
+          },
+          "method": {
+            "full_iou": 0.9879648138678402,
+            "hidden_iou": 0.9817320703653586
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000417036_train",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000417036",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9755199857983964,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.4500053261371303,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000417701_bus",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000417701",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9251732885522367,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.8957950885759968,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000418282_suitcase",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000418282",
+          "occlusion_bin": "[50,60)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000426656_bench",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000426656",
+          "occlusion_bin": "[60,70)",
+          "control": {
+            "full_iou": 0.8818031885651457,
+            "hidden_iou": 0.8717773296845744
+          },
+          "method": {
+            "full_iou": 0.9135567667865012,
+            "hidden_iou": 0.9019277108433735
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000428834_horse",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000428834",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9522537462387538,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.962137015082164,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000430753_knife",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000430753",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000433101_sofa",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000433101",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9444775472617951,
+            "hidden_iou": 0.5721925133689839
+          },
+          "method": {
+            "full_iou": 0.9540877097996752,
+            "hidden_iou": 0.7372881355932204
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000435042_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000435042",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.8280955685535838,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.8190574985180794,
+            "hidden_iou": 0.0004428697962798937
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000437537_chair",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000437537",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.8002671337306737,
+            "hidden_iou": 0.8680752196326146
+          },
+          "method": {
+            "full_iou": 0.8078021770590826,
+            "hidden_iou": 0.8976003458960871
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000437537_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000437537",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.6958304853041695,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.6693540870537795,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000439809_horse",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000439809",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.7406084515051355,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.7263984612918737,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000439946_bench",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000439946",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.8302264197632697,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.881692306636187,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000440161_giraffe",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000440161",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000447932_bear",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000447932",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000450160_bench",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000450160",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.836381503521319,
+            "hidden_iou": 0.7158189454036398
+          },
+          "method": {
+            "full_iou": 0.8321971969242515,
+            "hidden_iou": 0.6042533518261674
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000452682_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000452682",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000458748_cup",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000458748",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000459515_pizza",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000459515",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9855287752090507,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9807812538459645,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000468357_laptop",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000468357",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.7479243122250853,
+            "hidden_iou": 0.507850133809099
+          },
+          "method": {
+            "full_iou": 0.8767426133999168,
+            "hidden_iou": 0.8436415413366557
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000470385_bed",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000470385",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000470862_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000470862",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000473531_horse",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000473531",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000474446_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000474446",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000474699_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000474699",
+          "occlusion_bin": "[70,80)",
+          "control": {
+            "full_iou": 0.25006558856555183,
+            "hidden_iou": 0.09359457026655892
+          },
+          "method": {
+            "full_iou": 0.3459817564767655,
+            "hidden_iou": 0.2088729804282149
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000475578_pizza",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000475578",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9655554338433077,
+            "hidden_iou": 0.9706675657451113
+          },
+          "method": {
+            "full_iou": 0.9680055536610318,
+            "hidden_iou": 0.9787378805919374
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000479467_toilet",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000479467",
+          "occlusion_bin": "[60,70)",
+          "control": {
+            "full_iou": 0.6454259913623871,
+            "hidden_iou": 0.8632436128551004
+          },
+          "method": {
+            "full_iou": 0.5183214910159593,
+            "hidden_iou": 0.7962052806034975
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000485560_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000485560",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.8387117215594949,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.8276735935124176,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000493365_sofa",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000493365",
+          "occlusion_bin": "[60,70)",
+          "control": {
+            "full_iou": 0.23006444084966454,
+            "hidden_iou": 0.0014080317302925137
+          },
+          "method": {
+            "full_iou": 0.9608407981794983,
+            "hidden_iou": 0.9545757397609249
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000494504_door",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000494504",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000495039_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000495039",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9626055985231647,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.966220334920037,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000497097_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000497097",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000503928_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000503928",
+          "occlusion_bin": "[60,70)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000504057_bowl",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000504057",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.6009367723607203,
+            "hidden_iou": 0.006098718557190318
+          },
+          "method": {
+            "full_iou": 0.5940595839551233,
+            "hidden_iou": 0.006643729979831534
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000506296_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000506296",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.7735131020985104,
+            "hidden_iou": 0.19699646643109542
+          },
+          "method": {
+            "full_iou": 0.7605741002500815,
+            "hidden_iou": 0.10777385159010601
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000506296_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000506296",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000520342_car",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000520342",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9704309469903973,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9716423443109099,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000523536_chair",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000523536",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.699860111355067,
+            "hidden_iou": 0.3537159409794514
+          },
+          "method": {
+            "full_iou": 0.6856846948408443,
+            "hidden_iou": 0.3447257011818663
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000524059_elephant",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000524059",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000526166_bench",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000526166",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.5203403118557449,
+            "hidden_iou": 0.0938985228002569
+          },
+          "method": {
+            "full_iou": 0.6273961102560515,
+            "hidden_iou": 0.16256816544912028
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000531096_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000531096",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000536934_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000536934",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9509366359804906,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9499573529717698,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000536934_laptop",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000536934",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.7530935355463895,
+            "hidden_iou": 0.09106257070751023
+          },
+          "method": {
+            "full_iou": 0.7451704134740494,
+            "hidden_iou": 0.057154945965481374
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000537022_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000537022",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000541429_toy",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000541429",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000542359_refrigerator",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000542359",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9310555514822689,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000550359_toilet",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000550359",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000559403_bathtub",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000559403",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9709105067022638,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9735251585153324,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000561565_zebra",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000561565",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000562999_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000562999",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000567495_bear",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000567495",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.7853027478069505,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000570503_motorcycle",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000570503",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.8553118698972003,
+            "hidden_iou": 0.3987826353265447
+          },
+          "method": {
+            "full_iou": 0.8519739015526925,
+            "hidden_iou": 0.397709049255441
+          }
+        },
+        {
+          "id": "COCOA/COCO_train2014_000000580932_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_train2014_000000580932",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.4889788030678181,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.4954648204371554,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000004996_elephant",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000004996",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9539986589001366,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9310740304004393,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000005285_horse",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000005285",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.91870039978519,
+            "hidden_iou": 0.873216885007278
+          },
+          "method": {
+            "full_iou": 0.9105291224743735,
+            "hidden_iou": 0.8529411764705882
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000014909_TV",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000014909",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9144292061039212,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.9321901792673422,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000015537_table",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000015537",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.7761985014924161,
+            "hidden_iou": 0.31632805497460414
+          },
+          "method": {
+            "full_iou": 0.8459682326528043,
+            "hidden_iou": 0.5038989659264282
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000015537_door",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000015537",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.7991090438599364,
+            "hidden_iou": 0.36674259681093396
+          },
+          "method": {
+            "full_iou": 0.8034387533697153,
+            "hidden_iou": 0.38438735177865613
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000024836_truck",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000024836",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.7990764997731497,
+            "hidden_iou": 0.13508612873980055
+          },
+          "method": {
+            "full_iou": 0.7591496152240053,
+            "hidden_iou": 0.10701446367360588
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000034057_laptop",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000034057",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.7674208144796381,
+            "hidden_iou": 0.08172043010752689
+          },
+          "method": {
+            "full_iou": 0.7809954751131222,
+            "hidden_iou": 0.12688172043010754
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000060759_toilet",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000060759",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.911800902502393,
+            "hidden_iou": 0.8520742358078602
+          },
+          "method": {
+            "full_iou": 0.9040729566648382,
+            "hidden_iou": 0.821965529886322
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000064887_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000064887",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000068197_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000068197",
+          "occlusion_bin": "[70,80)",
+          "control": {
+            "full_iou": 0.9248549890291325,
+            "hidden_iou": 0.9174463320121996
+          },
+          "method": {
+            "full_iou": 0.9445089969268192,
+            "hidden_iou": 0.943001060445387
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000073268_elephant",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000073268",
+          "occlusion_bin": "[80,100]",
+          "control": {
+            "full_iou": 0.8009190327052421,
+            "hidden_iou": 0.8040054063888961
+          },
+          "method": {
+            "full_iou": 0.7989271656075536,
+            "hidden_iou": 0.8022298634990102
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000102399_keyboard",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000102399",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.9565417305280758,
+            "hidden_iou": 0.9465541490857946
+          },
+          "method": {
+            "full_iou": 0.9688340276133023,
+            "hidden_iou": 0.9663142503655382
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000109499_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000109499",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9706584417326003,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9775404513376446,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000112645_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000112645",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000116469_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000116469",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000139050_pizza",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000139050",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9849532158813117,
+            "hidden_iou": 0.8000584197458741
+          },
+          "method": {
+            "full_iou": 0.9844955073006365,
+            "hidden_iou": 0.7883597883597884
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000146037_house",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000146037",
+          "occlusion_bin": "[60,70)",
+          "control": {
+            "full_iou": 0.612511870385085,
+            "hidden_iou": 0.4086071550466971
+          },
+          "method": {
+            "full_iou": 0.614919589226894,
+            "hidden_iou": 0.4094292803970223
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000146735_bed",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000146735",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000154092_umbrella",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000154092",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9043223284100782,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.9061391442843698,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000169618_bus",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000169618",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9817663110890598,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9734530038474855,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000172707_bed",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000172707",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.40443542163811425,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.8934240362811792,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000173234_laptop",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000173234",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9885862467112112,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9900154264028089,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000173635_clock",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000173635",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000179246_bus",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000179246",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9647805304151603,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.96358077860947,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000191998_bed",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000191998",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000197935_bus",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000197935",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000220612_elephant",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000220612",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.5398470612479045,
+            "hidden_iou": 0.011635088066006275
+          },
+          "method": {
+            "full_iou": 0.5932898166507007,
+            "hidden_iou": 0.12590012475142354
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000231201_laptop",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000231201",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9637614294102844,
+            "hidden_iou": 0.5273972602739726
+          },
+          "method": {
+            "full_iou": 0.9642098199306566,
+            "hidden_iou": 0.30716723549488056
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000231336_banana",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000231336",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.8971460958858438,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.8983561507772279,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000232157_umbrella",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000232157",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000237436_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000237436",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000260571_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000260571",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000269573_guitar",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000269573",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.7483252811497706,
+            "hidden_iou": 0.3510964789911277
+          },
+          "method": {
+            "full_iou": 0.4590677778597242,
+            "hidden_iou": 0.1258072901045728
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000296835_book",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000296835",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.8644510691546133,
+            "hidden_iou": 0.5052283984589984
+          },
+          "method": {
+            "full_iou": 0.8797711323568966,
+            "hidden_iou": 0.5543330984770473
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000345332_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000345332",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.8973088059955715,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9204648072106456,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_test2014_000000347937_bus",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_test2014_000000347937",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000000042_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000000042",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.8765415252358129,
+            "hidden_iou": 0.1496629213483146
+          },
+          "method": {
+            "full_iou": 0.8740117489715418,
+            "hidden_iou": 0.13985751781027372
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000013843_bear",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000013843",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000013980_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000013980",
+          "occlusion_bin": "[60,70)",
+          "control": {
+            "full_iou": 0.37469598876442983,
+            "hidden_iou": 0.032234846069043435
+          },
+          "method": {
+            "full_iou": 0.42591102359957766,
+            "hidden_iou": 0.1199391698690513
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000014007_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000014007",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000045959_firehydrant",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000045959",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000051738_bed",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000051738",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.035709911405669495,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.885289863806195,
+            "hidden_iou": 0.002793816353138387
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000052290_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000052290",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9621677561339849,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9595839174123226,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000053503_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000053503",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.6106090251250039,
+            "hidden_iou": 0.3200388161086851
+          },
+          "method": {
+            "full_iou": 0.6265411969315817,
+            "hidden_iou": 0.36128093158660846
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000054513_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000054513",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.9780986259329009,
+            "hidden_iou": 0.9512295564184021
+          },
+          "method": {
+            "full_iou": 0.9771857828476038,
+            "hidden_iou": 0.9412518941601585
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000056373_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000056373",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000058797_toilet",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000058797",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9834516161582187,
+            "hidden_iou": 0.9902143522833178
+          },
+          "method": {
+            "full_iou": 0.9829077083543623,
+            "hidden_iou": 0.9948501872659176
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000065433_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000065433",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000069884_table",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000069884",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.8114400520002364,
+            "hidden_iou": 0.5276024177300201
+          },
+          "method": {
+            "full_iou": 0.646350092753734,
+            "hidden_iou": 0.028275441803778185
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000069884_doll",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000069884",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.7398349474318876,
+            "hidden_iou": 0.5386740331491713
+          },
+          "method": {
+            "full_iou": 0.7699960055541818,
+            "hidden_iou": 0.555414467679854
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000074035_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000074035",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000074132_bathtub",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000074132",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000080357_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000080357",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.8301366157175707,
+            "hidden_iou": 0.9610392652984725
+          },
+          "method": {
+            "full_iou": 0.8303870344802693,
+            "hidden_iou": 0.9584800262873774
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000092514_microwave",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000092514",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000092801_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000092801",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000098674_bird",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000098674",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.7616823904332187,
+            "hidden_iou": 0.06387939073671123
+          },
+          "method": {
+            "full_iou": 0.7623553158608509,
+            "hidden_iou": 0.06932382133995037
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000100329_bear",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000100329",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000108303_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000108303",
+          "occlusion_bin": "[50,60)",
+          "control": {
+            "full_iou": 0.9137742827771125,
+            "hidden_iou": 0.8696688948829209
+          },
+          "method": {
+            "full_iou": 0.9624324037747852,
+            "hidden_iou": 0.9599334833219212
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000126914_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000126914",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.7385448008876356,
+            "hidden_iou": 0.45840993629483945
+          },
+          "method": {
+            "full_iou": 0.9847211722974938,
+            "hidden_iou": 0.9767665643811011
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000133680_bench",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000133680",
+          "occlusion_bin": "[50,60)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000137413_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000137413",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000143450_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000143450",
+          "occlusion_bin": "[50,60)",
+          "control": {
+            "full_iou": 0.7645471003532351,
+            "hidden_iou": 0.5960250922384607
+          },
+          "method": {
+            "full_iou": 0.8899259121196589,
+            "hidden_iou": 0.8163002826149498
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000143450_cake",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000143450",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.8933876842622089,
+            "hidden_iou": 0.00296127562642369
+          },
+          "method": {
+            "full_iou": 0.8612949902585195,
+            "hidden_iou": 0.0037117903930131003
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000143450_spoon",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000143450",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000155591_keyboard",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000155591",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.6744801853579273,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.6837285463035964,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000155591_laptop",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000155591",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9422707226054506,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9797043641482872,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000166805_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000166805",
+          "occlusion_bin": "[50,60)",
+          "control": {
+            "full_iou": 0.9926727779847186,
+            "hidden_iou": 0.9936124634858812
+          },
+          "method": {
+            "full_iou": 0.9929249250887795,
+            "hidden_iou": 0.9935551324865016
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000168781_horse",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000168781",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.7778376476280543,
+            "hidden_iou": 0.15587199510029093
+          },
+          "method": {
+            "full_iou": 0.7729734480220589,
+            "hidden_iou": 0.16430081546360617
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000170893_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000170893",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000174113_microwave",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000174113",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.8713778921922581,
+            "hidden_iou": 0.7721771597785503
+          },
+          "method": {
+            "full_iou": 0.9633909586761579,
+            "hidden_iou": 0.9408008926357551
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000184700_toilet",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000184700",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000189103_bench",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000189103",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000207060_toothbrush",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000207060",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9109820611749732,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9451471611609154,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000212342_bench",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000212342",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9502991026919242,
+            "hidden_iou": 0.44
+          },
+          "method": {
+            "full_iou": 0.9575700094843508,
+            "hidden_iou": 0.5201793721973094
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000221911_plate",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000221911",
+          "occlusion_bin": "[60,70)",
+          "control": {
+            "full_iou": 0.9342707758256746,
+            "hidden_iou": 0.9217443548790868
+          },
+          "method": {
+            "full_iou": 0.9281611961369397,
+            "hidden_iou": 0.9116331645942891
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000222317_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000222317",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000222343_toilet",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000222343",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000229255_wateringcan",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000229255",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000237399_laptop",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000237399",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9680987351365006,
+            "hidden_iou": 0.8835039405743274
+          },
+          "method": {
+            "full_iou": 0.9602137977416728,
+            "hidden_iou": 0.8462046204620463
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000238292_bird",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000238292",
+          "occlusion_bin": "[60,70)",
+          "control": {
+            "full_iou": 0.5748840098615884,
+            "hidden_iou": 0.34865725989986346
+          },
+          "method": {
+            "full_iou": 0.5886165609050863,
+            "hidden_iou": 0.3678767476420101
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000242907_toilet",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000242907",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000244581_bed",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000244581",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000264976_toilet",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000264976",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.974263839811543,
+            "hidden_iou": 0.9416403785488959
+          },
+          "method": {
+            "full_iou": 0.9724465446509386,
+            "hidden_iou": 0.9360888074581021
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000277831_laptop",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000277831",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000285894_giraffe",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000285894",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000289388_toilet",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000289388",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000290165_elephant",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000290165",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000296056_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000296056",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000297425_cake",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000297425",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.8781836374031914,
+            "hidden_iou": 0.0024296675191815857
+          },
+          "method": {
+            "full_iou": 0.8862163144260412,
+            "hidden_iou": 0.29205055034651445
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000297604_elephant",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000297604",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000307573_refrigerator",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000307573",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000317480_chair",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000317480",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.7669359576968272,
+            "hidden_iou": 0.7570014844136566
+          },
+          "method": {
+            "full_iou": 0.7731944921006698,
+            "hidden_iou": 0.7521528103961171
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000320951_toilet",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000320951",
+          "occlusion_bin": "[50,60)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000322577_laptop",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000322577",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000328802_zebra",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000328802",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000328805_toilet",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000328805",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000331807_cuttingboard",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000331807",
+          "occlusion_bin": "[20,30)",
+          "control": {
+            "full_iou": 0.9850939727802981,
+            "hidden_iou": 0.964645582153882
+          },
+          "method": {
+            "full_iou": 0.984915378955114,
+            "hidden_iou": 0.9611656121205086
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000369386_toilet",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000369386",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9917232400260393,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9936777512629001,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000371782_teddybear",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000371782",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.9485393693170826,
+            "hidden_iou": 0.9160142143125415
+          },
+          "method": {
+            "full_iou": 0.9318932038834952,
+            "hidden_iou": 0.8781077851292663
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000388298_toilet",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000388298",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000395997_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000395997",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000426075_zebra",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000426075",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.8957473628342069,
+            "hidden_iou": 0.8721070970108198
+          },
+          "method": {
+            "full_iou": 0.8764745246749157,
+            "hidden_iou": 0.8465013695706307
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000428847_bicycle",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000428847",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.8484723155663547,
+            "hidden_iou": 0.8783249934158546
+          },
+          "method": {
+            "full_iou": 0.8477089640309918,
+            "hidden_iou": 0.8683743342632513
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000453369_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000453369",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.861770640854163,
+            "hidden_iou": 0.7534127812146415
+          },
+          "method": {
+            "full_iou": 0.873020831009274,
+            "hidden_iou": 0.7791398466647534
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000473370_laptop",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000473370",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.6692989316547582,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.9787318051010259,
+            "hidden_iou": 0.024793388429752067
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000488943_car",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000488943",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000489793_keyboard",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000489793",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.8188348604619615,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.8132129428250766,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000508639_horse",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000508639",
+          "occlusion_bin": "[50,60)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000529256_bed",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000529256",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.7839758175142311,
+            "hidden_iou": 0.4564763061968408
+          },
+          "method": {
+            "full_iou": 0.3973085260115607,
+            "hidden_iou": 0.19242703384078347
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000543525_refrigerator",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000543525",
+          "occlusion_bin": "[30,40)",
+          "control": {
+            "full_iou": 0.6177741205513269,
+            "hidden_iou": 0.00991414554374489
+          },
+          "method": {
+            "full_iou": 0.624116657319125,
+            "hidden_iou": 0.019094297237963957
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000550643_pot",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000550643",
+          "occlusion_bin": "[60,70)",
+          "control": {
+            "full_iou": 0.3781771349101988,
+            "hidden_iou": 0.10321653069412866
+          },
+          "method": {
+            "full_iou": 0.9563083179823003,
+            "hidden_iou": 0.993971607118598
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000559277_dog",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000559277",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000579034_phone",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000579034",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000579593_giraffe",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000579593",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000580698_bear",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000580698",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9571648162336828,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.9540669035890889,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000580951_elephant",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000580951",
+          "occlusion_bin": "[40,50)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000581033_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000581033",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.9293198677774113,
+            "hidden_iou": 0.1672686511396189
+          },
+          "method": {
+            "full_iou": 0.9515686123030894,
+            "hidden_iou": 0.49236978181359564
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000581422_cow",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000581422",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": null
+          }
+        },
+        {
+          "id": "COCOA/COCO_val2014_000000581717_cat",
+          "source": "COCOA",
+          "image_identity": "COCOA/COCO_val2014_000000581717",
+          "occlusion_bin": "[0,20)",
+          "control": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          },
+          "method": {
+            "full_iou": 0.0,
+            "hidden_iou": 0.0
+          }
+        }
+      ],
+      "full": {
+        "full_iou": {
+          "control": 0.46268153051292443,
+          "method": 0.48448551279861674,
+          "control_n": 321,
+          "method_n": 321,
+          "relative_gain_percent": 4.712524889748812,
+          "absolute_ci": [
+            0.006001506734720045,
+            0.03824487560693014
+          ],
+          "relative_ci_percent": [
+            1.2771260135731304,
+            8.46854013426393
+          ],
+          "undefined_bootstrap_samples": 0,
+          "image_clusters": 305
+        },
+        "hidden_iou": {
+          "control": 0.25955297924630555,
+          "method": 0.3119541542005406,
+          "control_n": 230,
+          "method_n": 230,
+          "relative_gain_percent": 20.189009236726356,
+          "absolute_ci": [
+            0.028094148980683895,
+            0.07830933595577702
+          ],
+          "relative_ci_percent": [
+            10.424589659139295,
+            32.283623145674134
+          ],
+          "undefined_bootstrap_samples": 0,
+          "image_clusters": 305
+        }
+      },
+      "historical_unseen": {
+        "full_iou": {
+          "control": 0.4231138968442489,
+          "method": 0.44427613115720066,
+          "control_n": 211,
+          "method_n": 211,
+          "relative_gain_percent": 5.001545558013601,
+          "absolute_ci": [
+            0.0051398753713413695,
+            0.03787764862477142
+          ],
+          "relative_ci_percent": [
+            1.2289070115188194,
+            9.193427620903003
+          ],
+          "undefined_bootstrap_samples": 0,
+          "image_clusters": 202
+        },
+        "hidden_iou": {
+          "control": 0.26359682612830476,
+          "method": 0.32827087039774394,
+          "control_n": 153,
+          "method_n": 153,
+          "relative_gain_percent": 24.53521357573529,
+          "absolute_ci": [
+            0.03472792785331544,
+            0.09840755519783273
+          ],
+          "relative_ci_percent": [
+            12.634288160755707,
+            41.631300984553775
+          ],
+          "undefined_bootstrap_samples": 0,
+          "image_clusters": 202
+        }
+      },
+      "occlusion_strata": {
+        "[0,20)": {
+          "objects": 203,
+          "full_iou": {
+            "control": 0.45535480433083975,
+            "method": 0.4633963240142153,
+            "control_n": 203,
+            "method_n": 203,
+            "relative_gain_percent": 1.7659898626067814,
+            "absolute_ci": [
+              -0.012841373068987316,
+              0.03008195985833264
+            ],
+            "relative_ci_percent": [
+              -2.775565619178108,
+              6.888303330225521
+            ],
+            "undefined_bootstrap_samples": 0,
+            "image_clusters": 198
+          },
+          "hidden_iou": {
+            "control": 0.17829633764730377,
+            "method": 0.2007516018058709,
+            "control_n": 112,
+            "method_n": 112,
+            "relative_gain_percent": 12.594349639972377,
+            "absolute_ci": [
+              -0.009339919188237938,
+              0.05459049077983359
+            ],
+            "relative_ci_percent": [
+              -4.82596463004306,
+              34.92451588064323
+            ],
+            "undefined_bootstrap_samples": 0,
+            "image_clusters": 198
+          }
+        },
+        "[20,30)": {
+          "objects": 30,
+          "full_iou": {
+            "control": 0.6619547327744435,
+            "method": 0.6749517724402733,
+            "control_n": 30,
+            "method_n": 30,
+            "relative_gain_percent": 1.9634333017539463,
+            "absolute_ci": [
+              -0.009924533964445084,
+              0.03761026454229357
+            ],
+            "relative_ci_percent": [
+              -1.5416648460009303,
+              5.695384002785786
+            ],
+            "undefined_bootstrap_samples": 0,
+            "image_clusters": 29
+          },
+          "hidden_iou": {
+            "control": 0.4141373819412923,
+            "method": 0.465348309914506,
+            "control_n": 30,
+            "method_n": 30,
+            "relative_gain_percent": 12.365685930876266,
+            "absolute_ci": [
+              -0.02114031995022217,
+              0.13620662673854106
+            ],
+            "relative_ci_percent": [
+              -4.922595059200584,
+              38.33900053978502
+            ],
+            "undefined_bootstrap_samples": 0,
+            "image_clusters": 29
+          }
+        },
+        "[30,40)": {
+          "objects": 24,
+          "full_iou": {
+            "control": 0.30560368161902923,
+            "method": 0.3283681724364839,
+            "control_n": 24,
+            "method_n": 24,
+            "relative_gain_percent": 7.449023747637074,
+            "absolute_ci": [
+              -5.7678334952979814e-05,
+              0.06100867934046724
+            ],
+            "relative_ci_percent": [
+              -0.01778881731448142,
+              22.076190442508917
+            ],
+            "undefined_bootstrap_samples": 0,
+            "image_clusters": 24
+          },
+          "hidden_iou": {
+            "control": 0.19025646416162903,
+            "method": 0.23913865746117816,
+            "control_n": 24,
+            "method_n": 24,
+            "relative_gain_percent": 25.692789737762666,
+            "absolute_ci": [
+              0.0006190400349511769,
+              0.1300113457831996
+            ],
+            "relative_ci_percent": [
+              0.35689650836184417,
+              118.52820057025987
+            ],
+            "undefined_bootstrap_samples": 0,
+            "image_clusters": 24
+          }
+        },
+        "[40,50)": {
+          "objects": 24,
+          "full_iou": {
+            "control": 0.41936192017557,
+            "method": 0.4451073756203616,
+            "control_n": 24,
+            "method_n": 24,
+            "relative_gain_percent": 6.139197243758573,
+            "absolute_ci": [
+              0.004419623474100698,
+              0.051168502405394056
+            ],
+            "relative_ci_percent": [
+              1.0790349093484604,
+              12.813842588552761
+            ],
+            "undefined_bootstrap_samples": 0,
+            "image_clusters": 24
+          },
+          "hidden_iou": {
+            "control": 0.2919292932030409,
+            "method": 0.3337314424903814,
+            "control_n": 24,
+            "method_n": 24,
+            "relative_gain_percent": 14.319271912965073,
+            "absolute_ci": [
+              0.003608960454317829,
+              0.09345258942639545
+            ],
+            "relative_ci_percent": [
+              1.2123560212175146,
+              39.595599885145965
+            ],
+            "undefined_bootstrap_samples": 0,
+            "image_clusters": 24
+          }
+        },
+        "[50,60)": {
+          "objects": 15,
+          "full_iou": {
+            "control": 0.4499587536899224,
+            "method": 0.5131574751700502,
+            "control_n": 15,
+            "method_n": 15,
+            "relative_gain_percent": 14.045447713120739,
+            "absolute_ci": [
+              0.016483632647281556,
+              0.11672471093078246
+            ],
+            "relative_ci_percent": [
+              3.9665678309840016,
+              29.56938542827256
+            ],
+            "undefined_bootstrap_samples": 0,
+            "image_clusters": 15
+          },
+          "hidden_iou": {
+            "control": 0.39526828403400127,
+            "method": 0.5042201279688414,
+            "control_n": 15,
+            "method_n": 15,
+            "relative_gain_percent": 27.564023812613314,
+            "absolute_ci": [
+              0.027646695205929057,
+              0.20642830230311304
+            ],
+            "relative_ci_percent": [
+              7.320720224693431,
+              61.183886721696176
+            ],
+            "undefined_bootstrap_samples": 0,
+            "image_clusters": 15
+          }
+        },
+        "[60,70)": {
+          "objects": 16,
+          "full_iou": {
+            "control": 0.5234052386197837,
+            "method": 0.6856018734452602,
+            "control_n": 16,
+            "method_n": 16,
+            "relative_gain_percent": 30.98872973705575,
+            "absolute_ci": [
+              0.05028444784055482,
+              0.29045072672368444
+            ],
+            "relative_ci_percent": [
+              8.762650106194569,
+              66.5456703757763
+            ],
+            "undefined_bootstrap_samples": 0,
+            "image_clusters": 16
+          },
+          "hidden_iou": {
+            "control": 0.39595405804656153,
+            "method": 0.6359273598470497,
+            "control_n": 16,
+            "method_n": 16,
+            "relative_gain_percent": 60.606349884225445,
+            "absolute_ci": [
+              0.08157162355722324,
+              0.4220164036577909
+            ],
+            "relative_ci_percent": [
+              16.424390383513092,
+              167.30961118087006
+            ],
+            "undefined_bootstrap_samples": 0,
+            "image_clusters": 16
+          }
+        },
+        "[70,80)": {
+          "objects": 5,
+          "full_iou": {
+            "control": 0.3840474070679249,
+            "method": 0.4390811852375599,
+            "control_n": 5,
+            "method_n": 5,
+            "relative_gain_percent": 14.32994394879521,
+            "absolute_ci": [
+              0.003930801579537319,
+              0.11494246260580737
+            ],
+            "relative_ci_percent": [
+              null,
+              null
+            ],
+            "undefined_bootstrap_samples": 53,
+            "image_clusters": 5
+          },
+          "hidden_iou": {
+            "control": 0.33611571186178624,
+            "method": 0.405458356084653,
+            "control_n": 5,
+            "method_n": 5,
+            "relative_gain_percent": 20.630586960296906,
+            "absolute_ci": [
+              0.005110945686637475,
+              0.14658373154402526
+            ],
+            "relative_ci_percent": [
+              null,
+              null
+            ],
+            "undefined_bootstrap_samples": 53,
+            "image_clusters": 5
+          }
+        },
+        "[80,100]": {
+          "objects": 4,
+          "full_iou": {
+            "control": 0.4454568576448834,
+            "method": 0.4440078695087645,
+            "control_n": 4,
+            "method_n": 4,
+            "relative_gain_percent": -0.32528136254983014,
+            "absolute_ci": [
+              -0.0028979762722378677,
+              0.0
+            ],
+            "relative_ci_percent": [
+              null,
+              null
+            ],
+            "undefined_bootstrap_samples": 308,
+            "image_clusters": 4
+          },
+          "hidden_iou": {
+            "control": 0.4466370066493648,
+            "method": 0.44762822752137743,
+            "control_n": 4,
+            "method_n": 4,
+            "relative_gain_percent": 0.22192985741345161,
+            "absolute_ci": [
+              -0.0013316571674144573,
+              0.004305319783452277
+            ],
+            "relative_ci_percent": [
+              null,
+              null
+            ],
+            "undefined_bootstrap_samples": 308,
+            "image_clusters": 4
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "method": "Shape-Aware",
+  "selected_step": 1200,
+  "study": "exploratory",
+  "scientific_success": false,
+  "original_benchmark_success": false,
+  "mechanism_accepted": false,
+  "mechanism_failed_checks": 8,
+  "registry_entry": "5178134c8720c596ff5a50518c9ecfa7245eac72be6a6a07e4768a6827c5b77e",
+  "base_revision": "5f74973cbb64c8568780732c17f43eb269d63a0d",
+  "shape_predictor_sha256": "3bb1a47ddd952824a960fb82867159c366c1c3e4a53a53bab1e06585adbd64a9",
+  "seed_slots": [
+    11,
+    22,
+    33,
+    44,
+    55,
+    66,
+    77,
+    88
+  ],
+  "recorded_hashes": {
+    "run_config": "8383d979a9ec7256e688e894f840d561f45eb595de295b33faee02230c5cb808",
+    "comparison": "3ba91305cf316bd181f6e23b33e5d55dac5cc63dbc018d610da37dba2302760c",
+    "registration": "6e74a5dca26e3c39abdf2efcb0b1871ab844ea380096a4d6f9e0696f54e1f049",
+    "fit": "c32cc23a9632802149fc01308334a59ce4c2d65893238e80834fe80851253947",
+    "mechanism": "0dd24507b7aa13545cb5fffa3f5a5420dd887a48438b70d91e40dbf30644c1ac",
+    "execution_package": "50b7e2815957993d699b29b8f01ddd2c46e1d7a2ed2bd4eb763117253d55a861",
+    "costs": "cf9a209d2986275baf57d134591cf2a935f7b487a116434d1f5f5d0804025e41"
+  },
+  "source": {
+    "releases/shape-aware/source/__init__.py": "b1ec6a5916f2bdcf0793e650ecd0a43b763d037c59edeb4c8411dea8b27caa91",
+    "releases/shape-aware/source/base.json": "0731fedf806c726a8252cbd7a739d1fa114fd74d285faf7dc8846defb33f0761",
+    "releases/shape-aware/source/check_model.py": "0de3769ebbb6512689ce03769376d34807582ee624494c47b35dadae2997893d",
+    "releases/shape-aware/source/engine.py": "a066c9b3dddc870dbda2e20887d6f1c378aadd5aed1eec846bf47d2fddb5c1c5",
+    "releases/shape-aware/source/frames.py": "acb2d7222f3762d1c3d08b6a475631f817e8fdd2c9c5b3c40d981411710fb37e",
+    "releases/shape-aware/source/observed_gate.py": "c421ec1f3d58fa65ebc8e6b40cb33cdc552fac754d62dc49178462fbc1012072",
+    "releases/shape-aware/source/observer.py": "7891d7d03ab881cdead53bbbd7134d9449d552c1c9be12317a5f5d7077b0b081",
+    "releases/shape-aware/source/prior-files.json": "86006fe3cb1d0c50d97726ccd145fd9f1f7ae4eb983afcd7c875fc324dfc8e69",
+    "releases/shape-aware/source/prior.py": "f8f353f034312a17541a6de963340e501b1046306bbce170db76ea6c1d81a44a",
+    "releases/shape-aware/source/processor.py": "d03f3621018a9d976a7570c4646359eea2761351fbc2203f038b004d283171f4",
+    "releases/shape-aware/source/selector.py": "773b781296536349bed873b6dd280f244c270c681a75ab3151fbcdf9508fdbbe",
+    "releases/shape-aware/source/spatial.py": "8d945d5dc57c451ee8bc44dce2ec607980d1fcdb5f81613a1ec307a4e8b2eceb",
+    "releases/shape-aware/source/terminal_rgb.py": "b114fc581642e35c1b39b59885ad9a8296a9cf5efea1d086e4db267e0ab4ddb7",
+    "releases/shape-aware/source/theta.npy": "aa30b383dff4d6fc15973d498982f908a944a16c824a1b86879b104fa57d0e92",
+    "releases/shape-aware/source/weights.json": "5c3df68d9e2e108f55740e154625ad770dfa168f085ce7f533f69e52734c2d32"
+  },
+  "evidence": {
+    "output/shape-aware/comparison.json": "a507e89bd3060228adfeac3ef1033d7ec6fad81a60226a1c3f971b0121e4f9f9",
+    "output/shape-aware/fit.csv": "5e7276c1eac37f93b667ef24eb4acdd16b668b2afb667f27255a9a9545e01ad6",
+    "output/shape-aware/metric_config.json": "6760f29d7e7868f4a24824623a89851504ff538874b360a05a7eb59b07e25875",
+    "output/shape-aware/original.csv": "ceb0da09942d105e034efe1948054161120959f3be76046111083fbe5a460a1b",
+    "output/shape-aware/per_target.csv": "f3db531db3f7af52e87eb10977eb05f0021b8a9fd5ad3bfe65212d46c99d711b",
+    "output/shape-aware/preference.json": "3d2aa3ab14524c0aaba2be4515f26abce94f1211cef47c7a40b60db6cf7fcae7",
+    "output/shape-aware/preferences.csv": "220e717493907a07666bcf0fada7591696c5566ff85eb190b1dfcb55448a7b95",
+    "output/shape-aware/registration.json": "b2f65bfd1bc6f9878cf0f1cdf5b12050717b359b662270ffca36ac410e1cf995",
+    "output/shape-aware/summary.json": "7098a6744271fb5a05c3c6e5558c172a06b19b4cfbc9cca9aa0a6c45fd620b6e",
+    "output/shape-aware/unseen.json": "393dbc2d9ab38f568e93a2ae773315d0aec09327e27cf4cff8b96cad862eb437",
+    "output/shape-aware/validation.csv": "0820f96e9888ada1908018faf54bde75b550aa839f1cf680656db397ae256098"
+  },
+  "implementation": "Reference extraction for inspection. External predictor and dedicated benchmark environment required."
+}

@@ -1,0 +1,16 @@
+{
+  "entry_id": "5178134c8720c596ff5a50518c9ecfa7245eac72be6a6a07e4768a6827c5b77e",
+  "recorded_utc": "2026-12-14T09:15:48.220002+00:00",
+  "status": "complete",
+  "protocol_sha256": "abf1c7a93536fb5ae72c969716a850d69339816a1a67e94ffb75f056bf0582d1",
+  "inputs_sha256": "2b2646b675f699f4789b391bb7ea544e3a72a30deea57db4356db9f6e5566b4d",
+  "references_sha256": "e51252748cd8d5cf1a7a3b4c95918b0ef66969ca0ff7496577de93947a82a953",
+  "summary_sha256": "7098a6744271fb5a05c3c6e5558c172a06b19b4cfbc9cca9aa0a6c45fd620b6e",
+  "targets": "2565",
+  "successes": "1400",
+  "failures": "1165",
+  "CLIP": "28.27342446599688",
+  "LPIPS": "0.6059411140155142",
+  "Feature Similarity": "0.3588605271619663",
+  "SSIM": "0.45222130316691933"
+}

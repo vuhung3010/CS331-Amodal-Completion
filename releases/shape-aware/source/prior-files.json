@@ -1,0 +1,14 @@
+{
+  "admission.json": "31a848e1fa1efd55afac6def070dba7f05061e9ba6ccd1c9717faf409c2408a6",
+  "local-contract.json": "add620883a4f952802a55374fe9aa355093133b52b81d44e0a7cb9db9a97add0",
+  "local-result.json": "d40cc0571b16304df460da3a6af07baa2d511392ef6beb3e5ea59ac66b034271",
+  "quadro-contract.json": "938fcb754e26d847542b4f65141b9af7f734cb84152fef20b78ea8c2ea957fa5",
+  "quadro-result.json": "1fe6ac0e4400fa6e390c0c67400bae55a30fdc7b3af2b71304528a6d25d72d8d",
+  "native-replay.json": "ef5e71aa8486cc35831a2f9e22b495179ae79b5fc3e94bdde4a389c778024a91",
+  "candidate/candidate.json": "5ee80295fcf4b5033ece26824123154f7e6d6e5d5c0a77d07805693cb648cdf0",
+  "candidate/best.pt": "3bb1a47ddd952824a960fb82867159c366c1c3e4a53a53bab1e06585adbd64a9",
+  "candidate/training.json": "8ac898447852189c4baea96e523bf947620beaf22c49dc28e21527ecfdf056c6",
+  "candidate/diagnostic-replay.json": "cc582c451b0983de3d1e2985d0cad08ed128419d6c22bbb00d1d95707cbdacc4",
+  "candidate/selected-native.json": "842bdb589ce588c51d63c3802cc30b5fb2b465392afeec4a6f577f02ded388ab",
+  "candidate/selected-masks.zip": "a55242e75e7a2825304fccb810e568fdca5de2446b7a629aa3be0cf691350d72"
+}

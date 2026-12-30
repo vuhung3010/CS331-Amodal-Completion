@@ -1,0 +1,73 @@
+{
+  "counted_utc": "2026-12-14T11:03:55.260545+00:00",
+  "targets": 2565,
+  "eligible": 1381,
+  "excluded": 1184,
+  "assessable": 1376,
+  "unassessable": 5,
+  "sole": 1323,
+  "tie2": 20,
+  "tie3": 33,
+  "skipped": 0,
+  "missing": 0,
+  "reviewer": "Project team (self-reported)",
+  "sole_by_position": {
+    "B": 484,
+    "A": 422,
+    "C": 417
+  },
+  "methods": {
+    "PD-MC": {
+      "sole": 364,
+      "tied": 43,
+      "sixths": 2280,
+      "exact_votes": "380",
+      "votes": 380.0,
+      "percentage": 27.61627906976744
+    },
+    "Surface-PMC": {
+      "sole": 516,
+      "tied": 49,
+      "sixths": 3210,
+      "exact_votes": "535",
+      "votes": 535.0,
+      "percentage": 38.88081395348837
+    },
+    "Shape-Aware": {
+      "sole": 443,
+      "tied": 47,
+      "sixths": 2766,
+      "exact_votes": "461",
+      "votes": 461.0,
+      "percentage": 33.502906976744185
+    }
+  },
+  "positions": {
+    "PD-MC": {
+      "B": 459,
+      "A": 461,
+      "C": 461
+    },
+    "Surface-PMC": {
+      "C": 459,
+      "B": 461,
+      "A": 461
+    },
+    "Shape-Aware": {
+      "A": 459,
+      "C": 461,
+      "B": 461
+    }
+  },
+  "attribution": {
+    "source": "Project team confirmation, 2026-12-30",
+    "researcher_involvement": true,
+    "independently_verified": false,
+    "source_metadata_conflict": true,
+    "note": "The original recording code assigned the same automated label to every row. Reviewer attribution comes from the team. No separate human ballot export was available for independent verification. The choices and counts are unchanged.",
+    "original_choices_sha256": "88edc32ae1303e964d4c56fe24eac38b4ac02da18207779ddb9e70d7faaeee32",
+    "original_summary_sha256": "51ec415178123b2789abab0838e0b0ecff6b90e6b2c9e3446ae53a68d0ca4000"
+  },
+  "source_sha256": "25bd91fddf8a3389e1ab6cab62e05681458085502b501b1c68a294c3f34238f8",
+  "source_decisions_sha256": "f81db9de8090dd89ba87cb628956a5d84868194e3e7f10ad73a9cf76afd1febe"
+}
